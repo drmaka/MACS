@@ -6,6 +6,10 @@ Mohammad Amir Khusru Akhtar
 Usha Martin University, Ranchi 834001, India  
 akakhtar.2024@gmail.com
 
+## Published research paper
+
+Akhtar, M. A. K. (2026). *Minimum autonomy-enabling cargo selection for Mars settlements: A causal, finite-horizon optimisation framework* (Version V1). Zenodo. [https://doi.org/10.5281/zenodo.25797292](https://doi.org/10.5281/zenodo.25797292)
+
 ## Research scope
 
 MACS selects the least-mass admissible cargo manifest that supports a causal operating policy meeting essential-service entitlements, qualified local replacement obligations and specified external material-service dependency limits. The method builds on the Aegis Civilisation Viability Model (ACVM), introduced in *Open Letter: Project Aegis* (Shunya, revised edition 2026).
