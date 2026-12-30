@@ -6,7 +6,7 @@ Mohammad Amir Khusru Akhtar
 Usha Martin University, Ranchi 834001, India  
 akakhtar.2024@gmail.com
 
-## Published research paper
+## Research paper
 
 Akhtar, M. A. K. (2026). *Minimum autonomy-enabling cargo selection for Mars settlements: A causal, finite-horizon optimisation framework* (Version V1). Zenodo. [https://doi.org/10.5281/zenodo.25797292](https://doi.org/10.5281/zenodo.25797292)
 
