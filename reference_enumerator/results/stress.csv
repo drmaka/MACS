@@ -1,0 +1,13 @@
+case,status,mass,manifest,fixed_base_manifest,checked,states
+water interruption f2 onward,FEASIBLE,6,011100,INFEASIBLE,32,1369
+tool delayed beyond cutoff,INFEASIBLE,,,INFEASIBLE,58,1086
+tool blocked at landing,INFEASIBLE,,,INFEASIBLE,58,1850
+double controller loss,FEASIBLE,5,001100,FEASIBLE,24,874
+maker lost at day 2,FEASIBLE,5,001100,FEASIBLE,24,923
+qualification failure after t=1,INFEASIBLE,,,INFEASIBLE,58,5320
+fabrication duration two,FEASIBLE,6,001110,INFEASIBLE,32,1359
+higher terminal oxygen reserve,FEASIBLE,5,001100,FEASIBLE,24,974
+increased incumbent demand,FEASIBLE,7,101100,INFEASIBLE,40,1305
+staff relaxed under maker loss (invalid ablation),FEASIBLE,5,001100,FEASIBLE,24,892
+duration shortened (invalid ablation),FEASIBLE,5,001100,FEASIBLE,24,892
+external provenance ignored (invalid ablation),FEASIBLE,5,001100,FEASIBLE,24,892

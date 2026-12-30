@@ -1,0 +1,188 @@
+{
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "scipy": "1.17.0",
+  "numpy": "2.3.5",
+  "runs": [
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "acvm_research",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_C10_unknown_qa (test_acvm.Tests.test_C10_unknown_qa) ... ok\ntest_C1_complementarity (test_acvm.Tests.test_C1_complementarity) ... ok\ntest_C2_seedless_cycle (test_acvm.Tests.test_C2_seedless_cycle) ... ok\ntest_C3_nonanticipativity (test_acvm.Tests.test_C3_nonanticipativity) ... ok\ntest_C4_staff_matching (test_acvm.Tests.test_C4_staff_matching) ... ok\ntest_C5_entitlements (test_acvm.Tests.test_C5_entitlements) ... ok\ntest_C6_sensitivity_exact (test_acvm.Tests.test_C6_sensitivity_exact) ... ok\ntest_C7_imported_seed (test_acvm.Tests.test_C7_imported_seed) ... ok\ntest_C8_terminal_and_horizon (test_acvm.Tests.test_C8_terminal_and_horizon) ... ok\ntest_C9_shared_asset (test_acvm.Tests.test_C9_shared_asset) ... ok\ntest_cutoff (test_acvm.Tests.test_cutoff) ... ok\ntest_horizon_bound (test_acvm.Tests.test_horizon_bound) ... ok\ntest_imported_input_taint (test_acvm.Tests.test_imported_input_taint) ... ok\ntest_known_optimum (test_acvm.Tests.test_known_optimum) ... ok\ntest_replacement_initial_stock_rejected (test_acvm.Tests.test_replacement_initial_stock_rejected) ... ok\ntest_restricted_budget (test_acvm.Tests.test_restricted_budget) ... ok\ntest_storage_capacity (test_acvm.Tests.test_storage_capacity) ... ok\ntest_target_nesting (test_acvm.Tests.test_target_nesting) ... ok\ntest_witness_and_tamper (test_acvm.Tests.test_witness_and_tamper) ... ok\ntest_zero_denominator (test_acvm.Tests.test_zero_denominator) ... ok\n\n----------------------------------------------------------------------\nRan 20 tests in 0.465s\n\nOK\n"
+    },
+    {
+      "command": [
+        "python",
+        "experiments/run.py"
+      ],
+      "cwd": "acvm_research",
+      "exit_code": 0,
+      "stdout": "Enumerated 58 allowed manifests; 11 joint feasible; exact mass 5 MILP selector agrees.\nStress rows: 12 expansion rows: 3 thresholds: 8 analytic rows: 15\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-v"
+      ],
+      "cwd": "prototype_snapshot",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_boundary (test_cargo.CargoTests.test_boundary) ... ok\ntest_branch (test_cargo.CargoTests.test_branch) ... ok\ntest_causal (test_cargo.CargoTests.test_causal) ... ok\ntest_cutoff (test_cargo.CargoTests.test_cutoff) ... ok\ntest_duplicate (test_cargo.CargoTests.test_duplicate) ... ok\ntest_fractional (test_cargo.CargoTests.test_fractional) ... ok\ntest_limits (test_cargo.CargoTests.test_limits) ... ok\ntest_revealed (test_cargo.CargoTests.test_revealed) ... ok\ntest_branch (test_core.Tests.test_branch) ... ok\ntest_capacity_before_withdrawal (test_core.Tests.test_capacity_before_withdrawal) ... ok\ntest_deficit (test_core.Tests.test_deficit) ... ok\ntest_seed (test_core.Tests.test_seed) ... ok\ntest_time (test_core.Tests.test_time) ... ok\ntest_tree (test_core.Tests.test_tree) ... ok\n\n----------------------------------------------------------------------\nRan 14 tests in 0.004s\n\nOK\n"
+    },
+    {
+      "command": [
+        "python",
+        "acvm_oxygen_test.py"
+      ],
+      "cwd": "legacy",
+      "exit_code": 0,
+      "stdout": "normal 30.0\nfailure 2.727272727272727\nrepair 10.0\nlate repair 2.727272727272727\ndelayed cargo 2.727272727272727\nearly cargo 4.090909090909091\nstaff loss 2.727272727272727\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "acvm_coupled_test.py"
+      ],
+      "cwd": "legacy",
+      "exit_code": 0,
+      "stdout": "baseline (30, ['oxygen'])\npower loss (3, ['battery'])\ncontroller loss (3, ['oxygen'])\ncommon mode (3, ['oxygen', 'battery'])\nearly repair (10, ['oxygen'])\nstaff loss (3, ['oxygen', 'battery'])\nearly cargo (5, ['oxygen'])\nlate cargo (3, ['oxygen'])\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "acvm_sensitivity.py"
+      ],
+      "cwd": "legacy",
+      "exit_code": 0,
+      "stdout": "reserve 0 0.000000\nreserve 60 1.363636\nreserve 120 2.727273\nreserve 180 4.090909\nreserve 240 5.454545\ndemand 70 4.000000\ndemand 84 2.727273\ndemand 100 2.000000\nproduction 0 1.428571\nproduction 20 1.875000\nproduction 40 2.727273\nproduction 60 5.000000\nproduction 84 censored\nproduction 100 censored\nrepair 0 30.000000\nrepair 1 20.000000\nrepair 2 10.000000\nrepair 3 2.727273\nrepair 4 2.727273\nAll assertions passed; exact rational mass balance checked at every interval.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "acvm_event.py"
+      ],
+      "cwd": "legacy",
+      "exit_code": 0,
+      "stdout": "baseline (Fraction(30, 1), (0,))\npower (Fraction(3, 1), (2,))\ncontroller (Fraction(30, 11), (0,))\ncommon (Fraction(30, 11), (0,))\nrepair2 (Fraction(10, 1), (0,))\nrepair3 (Fraction(30, 11), (0,))\nwater limited (Fraction(1, 1), (1,))\nzero battery (Fraction(0, 1), (2,))\nsimultaneous (Fraction(3, 1), (0, 2))\ncensored (None, ())\nAll assertions passed; exact net stock balances and battery bounds checked.\n",
+      "stderr": ""
+    }
+  ],
+  "original_prototype_hashes": {
+    "core.py": {
+      "sha256": "e5bc276997d0dac397410a3137f6083be48d600b74b94327ecd2b862326247ac",
+      "git_blob": "3a23eb79e17d52765f37f0e662854eadb1ef412f"
+    },
+    "cargo.py": {
+      "sha256": "3a8166ee6eb1ae6f16f4dcf56487a3742f3262f2095527693a6b36507b23b492",
+      "git_blob": "6ac749b044613ad1b3af1e951c533d06483a9cb9"
+    },
+    "test_core.py": {
+      "sha256": "864dda0bd96cfeb08744810d9123fa0afe8bdc35188a88327cdb224a5088c64d",
+      "git_blob": "84322fcac31fa90296405b4fc7056d155abcde39"
+    },
+    "test_cargo.py": {
+      "sha256": "ba001b2a63e155bc000f24ba4ef9278774704497aaf3c3b857194cc18226c933",
+      "git_blob": "2416d8cb7ec72a6669e255aa519ccc702e1c92e9"
+    }
+  },
+  "original_v1_hashes": {
+    "acvm_oxygen_test.py": {
+      "sha256": "149d1313fdcfa2bf2885cbf23e6201aa645192f0f79cca46a3a3de41443cf741",
+      "git_blob": "daf21a92851698f7cbdcc56e844a844ca1d7bca3"
+    },
+    "acvm_coupled_test.py": {
+      "sha256": "7bf4b6530cecaa8b1891df35fb4633e849e914e8fc80be5c50c913fc95b9be81",
+      "git_blob": "4c602e815fe6d74a467ab8f53d16ea472fb0cbbb"
+    },
+    "acvm_sensitivity.py": {
+      "sha256": "c19f627a1814fc0d192f82dee194f6b93a9f91a468fd7a57d31fb37f292ac02f",
+      "git_blob": "0043e43964a919362ef935b57a88cb311d7868bb"
+    },
+    "acvm_event.py": {
+      "sha256": "87017fe506f33a85b7a4651ee1d917257dacc10205968de835cd05a69d54d6c5",
+      "git_blob": "6b6361bae5cfcd3383e68dde3f3e61d1f98b606d"
+    }
+  },
+  "artifact_hashes": {
+    "data/benchmark.json": {
+      "sha256": "56bd5b9aa3de7deed5ba0626c3ed4eff209d8572c8abc6ee8bef34386974a177",
+      "git_blob": "f1c60ccae056a04e160c175830ecb55193e4dbf5"
+    },
+    "data/make_benchmark.py": {
+      "sha256": "b75cfe23d3da5e0b63970d2375e10ec745d7a36280f6096893ef6251619b5e3b",
+      "git_blob": "c9e0e3b5530ff944a0df73acdcafc5562beced12"
+    },
+    "experiments/PROTOCOL.md": {
+      "sha256": "39b130515f5f89fdde975e341af38d6b64713e8450c35dd3f8cff9420e3e7273",
+      "git_blob": "e7e72833410733f58621f330187955c50d96ea71"
+    },
+    "experiments/run.py": {
+      "sha256": "c6b1a6db7e49cde81ce24e8bb394879bdc5d44691556d7f1a91cb097fb79edfa",
+      "git_blob": "e37e691c1adce47b9f36d1dc3b87427f24433a40"
+    },
+    "figures/budget_horizon.tex": {
+      "sha256": "6624eb1a22a0ec71743a09a0d1d928d637c72afe4e820b8b4cf977bd3b4e31e3",
+      "git_blob": "54ee3055cf44ef0e7fdca740af76f4f1cf2c95b5"
+    },
+    "results/analytic_horizon.csv": {
+      "sha256": "95723134881d2eeeea1f393c1f6073bcc3cc1128823f0e02c6e6f6d09dcc884a",
+      "git_blob": "6faca0f55069bc963130c64d6bb19a6c07c1ca6b"
+    },
+    "results/budget_frontier.csv": {
+      "sha256": "20bd05fd6ae0060268e810dd411f79eb5e1ca5d95c09b0ec4eee1a8303bb4d0d",
+      "git_blob": "70d073fcc86d3838e884b4bded51d50e2fdbf83a"
+    },
+    "results/expansion.csv": {
+      "sha256": "7370b958f1cf74c0e160718ab846bf67c42ad6ab92cb7bae6f52f096da7ed371",
+      "git_blob": "e513022f31196d5c3b155e2366cbe63e5bd1dbbb"
+    },
+    "results/macs_witness.json": {
+      "sha256": "e344b7bdb796685d41293ca2a4efdaf9184bfb3831bcf81536b2dbbb67c4f315",
+      "git_blob": "4d0820a4af5084b277917244cdd955fa7b3ccba0"
+    },
+    "results/portfolios.csv": {
+      "sha256": "c1a34f39f78bcd6e59083d0dcdc93a101fe6e77a9a9f1bfccb82cfdac964a65f",
+      "git_blob": "375e7ab96c4674a36078169db532d5a5bd55b695"
+    },
+    "results/stress.csv": {
+      "sha256": "38a39f28c70cf903bda0a72b7ddc5aca54adafb4610e0636847cbbc37554bcef",
+      "git_blob": "b33332a67f6b60cc8b152a3b9cb439190146ce32"
+    },
+    "results/summary.json": {
+      "sha256": "0176bf51b7dbf459ed39a32a6bfe99052b3d6c9774bcc8c9e85b3e850e47a4d5",
+      "git_blob": "7b54be60f7141e1af5e52ee372054dc16ee90326"
+    },
+    "results/thresholds.csv": {
+      "sha256": "5b930cb0fc5457776fc600f6eae218d18494de225781ebb82095518d2547a0c1",
+      "git_blob": "31cce494b678cf6501720bc9280c208bfa73081d"
+    },
+    "run_all.py": {
+      "sha256": "cff754262321e45532fcbb438f69363dbc231461b4fade09641a896f7018dfc8",
+      "git_blob": "baa5ef82d131bdf665ba24e1c4aa3b379dfc61cf"
+    },
+    "src/acvm.py": {
+      "sha256": "5feeca15b55c3b68d357cd7ff02221e0efe342044c8546a0e9af7386189b4add",
+      "git_blob": "0cdb96ba10d342a841d85a1b7d65796f002cd30b"
+    },
+    "tests/test_acvm.py": {
+      "sha256": "7344ba99b16ae2bd67a9f37009691b26df4de90cabf8696d61373c7959865c1a",
+      "git_blob": "6399386ae8523b20a9da5dfed3552143657bd52a"
+    }
+  }
+}

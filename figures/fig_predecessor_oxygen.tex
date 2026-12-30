@@ -1,0 +1,19 @@
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=.87\linewidth,height=5.8cm,
+  xmin=0,xmax=30,ymin=0,ymax=125,
+  xlabel={Elapsed Earth days},ylabel={Usable oxygen (kg)},
+  grid=major,major grid style={gray!18},legend style={font=\footnotesize,at={(.98,.98)},anchor=north east,draw=none},
+  tick label style={font=\footnotesize},label style={font=\small}]
+\addplot[blue!65!black,thick] coordinates {(0,120)(30,0)};
+\addlegendentry{Normal}
+\addplot[orange!85!black,thick] coordinates {(0,120)(2.7272727,0)};
+\addlegendentry{Unrepaired loss}
+\addplot[teal!70!black,thick,dashed] coordinates {(0,120)(2,32)(10,0)};
+\addlegendentry{Repair on day 2}
+\end{axis}
+\end{tikzpicture}
+\caption{Predecessor oxygen model: constant normal or degraded rates and the piecewise-linear assumed day-2 repair. Lines stop at the intervention threshold.}
+\label{fig:legacy-oxygen}
+\end{figure}

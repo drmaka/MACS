@@ -1,0 +1,302 @@
+{
+  "checker": {
+    "diagnostics": {
+      "f4": {
+        "addition": [
+          {
+            "E": 0,
+            "L": 9
+          },
+          {
+            "E": 0,
+            "L": 5
+          },
+          {
+            "E": 0,
+            "L": 15
+          },
+          {
+            "E": 0,
+            "L": 5
+          },
+          {
+            "E": 0,
+            "L": 2
+          }
+        ],
+        "commodity_service_EDI": {
+          "energy": "0",
+          "ore": null,
+          "oxygen": "0",
+          "replacement": null,
+          "water": "0"
+        },
+        "final_lots": [
+          {
+            "E": 0,
+            "L": 1
+          },
+          {
+            "E": 0,
+            "L": 1
+          },
+          {
+            "E": 0,
+            "L": 7
+          },
+          {
+            "E": 0,
+            "L": 4
+          },
+          {
+            "E": 0,
+            "L": 0
+          }
+        ],
+        "max_positive_denominator_commodity_EDI": "0",
+        "spill": [
+          {
+            "E": 0,
+            "L": 0
+          },
+          {
+            "E": 0,
+            "L": 0
+          },
+          {
+            "E": 0,
+            "L": 0
+          },
+          {
+            "E": 0,
+            "L": 0
+          },
+          {
+            "E": 0,
+            "L": 0
+          }
+        ],
+        "tagged_inventory_balance": true,
+        "withdrawal": [
+          {
+            "E": 0,
+            "L": 10
+          },
+          {
+            "E": 0,
+            "L": 5
+          },
+          {
+            "E": 0,
+            "L": 10
+          },
+          {
+            "E": 0,
+            "L": 2
+          },
+          {
+            "E": 0,
+            "L": 2
+          }
+        ]
+      },
+      "n4": {
+        "addition": [
+          {
+            "E": 0,
+            "L": 9
+          },
+          {
+            "E": 0,
+            "L": 5
+          },
+          {
+            "E": 0,
+            "L": 15
+          },
+          {
+            "E": 0,
+            "L": 5
+          },
+          {
+            "E": 0,
+            "L": 3
+          }
+        ],
+        "commodity_service_EDI": {
+          "energy": "0",
+          "ore": null,
+          "oxygen": "0",
+          "replacement": null,
+          "water": "0"
+        },
+        "final_lots": [
+          {
+            "E": 0,
+            "L": 1
+          },
+          {
+            "E": 0,
+            "L": 1
+          },
+          {
+            "E": 0,
+            "L": 7
+          },
+          {
+            "E": 0,
+            "L": 3
+          },
+          {
+            "E": 0,
+            "L": 2
+          }
+        ],
+        "max_positive_denominator_commodity_EDI": "0",
+        "spill": [
+          {
+            "E": 0,
+            "L": 0
+          },
+          {
+            "E": 0,
+            "L": 0
+          },
+          {
+            "E": 0,
+            "L": 0
+          },
+          {
+            "E": 0,
+            "L": 0
+          },
+          {
+            "E": 0,
+            "L": 0
+          }
+        ],
+        "tagged_inventory_balance": true,
+        "withdrawal": [
+          {
+            "E": 0,
+            "L": 10
+          },
+          {
+            "E": 0,
+            "L": 5
+          },
+          {
+            "E": 0,
+            "L": 10
+          },
+          {
+            "E": 0,
+            "L": 3
+          },
+          {
+            "E": 0,
+            "L": 1
+          }
+        ]
+      }
+    },
+    "leaves": {
+      "f4": {
+        "edi": "0",
+        "replacement": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "reserve": "0",
+        "rici": "1"
+      },
+      "n4": {
+        "edi": "0",
+        "replacement": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "reserve": "0",
+        "rici": "1"
+      }
+    },
+    "nodes": 8,
+    "paths": 2,
+    "verified": true
+  },
+  "solver": {
+    "arcs": 520,
+    "cost": 6,
+    "gap": 0.0,
+    "leaves": {
+      "f4": {
+        "edi": "0",
+        "replacement": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "reserve": "0",
+        "rici": "1"
+      },
+      "n4": {
+        "edi": "0",
+        "replacement": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "reserve": "0",
+        "rici": "1"
+      }
+    },
+    "manifest": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "mass": 5,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "policy": {
+      "f2": [
+        "controller-repair"
+      ],
+      "f3": [
+        "oxygen-production",
+        "qualified-fabrication"
+      ],
+      "f4": [],
+      "n0": [
+        "oxygen-production"
+      ],
+      "n1": [
+        "qualified-fabrication"
+      ],
+      "n2": [
+        "qualified-fabrication"
+      ],
+      "n3": [
+        "oxygen-production",
+        "qualified-fabrication"
+      ],
+      "n4": []
+    },
+    "reserve": "0",
+    "rows": 343,
+    "solver_status": 0,
+    "status": "FEASIBLE"
+  }
+}

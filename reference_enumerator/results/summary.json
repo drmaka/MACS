@@ -1,0 +1,97 @@
+{
+  "scope": "synthetic bounded model only",
+  "n_portfolios": 58,
+  "joint_feasible": 11,
+  "mass_best": {
+    "z": "001100",
+    "mass": 5,
+    "volume": 4,
+    "cost": 6,
+    "horizon_status": "FEASIBLE",
+    "horizon_value": "5",
+    "horizon_censored": true,
+    "rici_status": "FEASIBLE",
+    "rici_value": "1",
+    "edi_status": "FEASIBLE",
+    "edi_value": "0",
+    "joint_status": "FEASIBLE",
+    "joint_value": "1"
+  },
+  "cost_best": {
+    "z": "001100",
+    "mass": 5,
+    "volume": 4,
+    "cost": 6,
+    "horizon_status": "FEASIBLE",
+    "horizon_value": "5",
+    "horizon_censored": true,
+    "rici_status": "FEASIBLE",
+    "rici_value": "1",
+    "edi_status": "FEASIBLE",
+    "edi_value": "0",
+    "joint_status": "FEASIBLE",
+    "joint_value": "1"
+  },
+  "empty": {
+    "z": "000000",
+    "mass": 0,
+    "volume": 0,
+    "cost": 0,
+    "horizon_status": "FEASIBLE",
+    "horizon_value": "4",
+    "horizon_censored": false,
+    "rici_status": "INFEASIBLE",
+    "rici_value": "",
+    "edi_status": "INFEASIBLE",
+    "edi_value": "",
+    "joint_status": "INFEASIBLE",
+    "joint_value": ""
+  },
+  "consumables_only_horizon_best": {
+    "z": "100000",
+    "mass": 2,
+    "volume": 2,
+    "cost": 2,
+    "horizon_status": "FEASIBLE",
+    "horizon_value": "5",
+    "horizon_censored": true,
+    "rici_status": "FEASIBLE",
+    "rici_value": "0",
+    "edi_status": "FEASIBLE",
+    "edi_value": "1/20",
+    "joint_status": "INFEASIBLE",
+    "joint_value": ""
+  },
+  "greedy_horizon": {
+    "z": "100000",
+    "mass": 2,
+    "volume": 2,
+    "cost": 2,
+    "horizon_status": "FEASIBLE",
+    "horizon_value": "5",
+    "horizon_censored": true,
+    "rici_status": "FEASIBLE",
+    "rici_value": "0",
+    "edi_status": "FEASIBLE",
+    "edi_value": "1/20",
+    "joint_status": "INFEASIBLE",
+    "joint_value": ""
+  },
+  "greedy_trace": [
+    {
+      "z": "100000",
+      "MAV": "1/2"
+    }
+  ],
+  "pair_complementarity": {
+    "a": "tool",
+    "b": "fabricator",
+    "horizon_CAI": 1,
+    "joint_indicator_CAI": 1
+  },
+  "milp_selector": {
+    "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "objective": 5.0,
+    "n_precomputed_feasible": 11
+  }
+}

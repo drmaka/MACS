@@ -1,0 +1,239 @@
+{
+  "baseline_agreement": 58,
+  "baseline_cases": 58,
+  "baseline_minimum": {
+    "arcs": 520,
+    "cost": 6,
+    "gap": 0.0,
+    "manifest": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "mass": 5,
+    "reserve": "0",
+    "rows": 343
+  },
+  "comparators": [
+    {
+      "cost": 6,
+      "full_joint_reevaluation": "FEASIBLE",
+      "manifest": "001100",
+      "mass": 5,
+      "mass_optima": 1,
+      "method": "MACS",
+      "reserve": "0",
+      "status": "FEASIBLE"
+    },
+    {
+      "cost": 2,
+      "full_joint_reevaluation": "INFEASIBLE",
+      "manifest": "100000",
+      "mass": 2,
+      "mass_optima": 1,
+      "method": "service only + stock",
+      "reserve": "0",
+      "status": "FEASIBLE"
+    },
+    {
+      "cost": 6,
+      "full_joint_reevaluation": "FEASIBLE",
+      "manifest": "001100",
+      "mass": 5,
+      "mass_optima": 1,
+      "method": "closure target only + service",
+      "reserve": "0",
+      "status": "FEASIBLE"
+    },
+    {
+      "cost": 2,
+      "full_joint_reevaluation": "INFEASIBLE",
+      "manifest": "100000",
+      "mass": 2,
+      "mass_optima": 1,
+      "method": "EDI target only + service",
+      "reserve": "0",
+      "status": "FEASIBLE"
+    },
+    {
+      "cost": "",
+      "full_joint_reevaluation": "NOT_APPLICABLE",
+      "manifest": "",
+      "mass": "",
+      "mass_optima": "",
+      "method": "static stock coverage (no production)",
+      "reserve": "",
+      "status": "STATIC_SCREEN_FAIL"
+    },
+    {
+      "cost": 2,
+      "full_joint_reevaluation": "INFEASIBLE",
+      "manifest": "100000",
+      "mass": 2,
+      "mass_optima": 1,
+      "method": "spares/maintenance, fabrication excluded",
+      "reserve": "0",
+      "status": "FEASIBLE"
+    },
+    {
+      "cost": 2,
+      "full_joint_reevaluation": "INFEASIBLE",
+      "manifest": "100000",
+      "mass": 2,
+      "mass_optima": "",
+      "method": "saved greedy MAV (no rerun)",
+      "reserve": "",
+      "status": "FEASIBLE"
+    }
+  ],
+  "counterexamples": [
+    {
+      "constraints": "both",
+      "cost": 2,
+      "fixture": "separate optima",
+      "full_joint_reevaluation": "FEASIBLE",
+      "manifest": "1",
+      "mass": 2,
+      "mass_optima": 1,
+      "reserve": "0",
+      "status": "FEASIBLE"
+    },
+    {
+      "constraints": "closure-only",
+      "cost": 0,
+      "fixture": "separate optima",
+      "full_joint_reevaluation": "INFEASIBLE",
+      "manifest": "0",
+      "mass": 0,
+      "mass_optima": 1,
+      "reserve": "0",
+      "status": "FEASIBLE"
+    },
+    {
+      "constraints": "dependency-only",
+      "cost": 0,
+      "fixture": "separate optima",
+      "full_joint_reevaluation": "INFEASIBLE",
+      "manifest": "0",
+      "mass": 0,
+      "mass_optima": 1,
+      "reserve": "0",
+      "status": "FEASIBLE"
+    },
+    {
+      "constraints": "single causal policy",
+      "cost": 2,
+      "fixture": "clairvoyance",
+      "full_joint_reevaluation": "FEASIBLE",
+      "manifest": "1",
+      "mass": 2,
+      "mass_optima": 1,
+      "reserve": "0",
+      "status": "FEASIBLE"
+    },
+    {
+      "constraints": "separate clairvoyant policies",
+      "cost": 0,
+      "fixture": "clairvoyance",
+      "full_joint_reevaluation": "INFEASIBLE",
+      "manifest": "0",
+      "mass": 0,
+      "mass_optima": "",
+      "reserve": "",
+      "status": "FEASIBLE"
+    }
+  ],
+  "generated_agreement": 6,
+  "generated_cases": 6,
+  "independently_verified_baseline_policies": 11,
+  "long_horizons": [
+    {
+      "arcs": 115,
+      "elapsed_seconds": 0.013498,
+      "horizon_days": 30,
+      "mass": 1,
+      "policy_sha256": "cbfc085ef2a05229ece87b939e6f2b16afdbdd098f0f841f7e3088b3b985861d",
+      "right_censored": true,
+      "rows": 89,
+      "status": "FEASIBLE",
+      "verified": true
+    },
+    {
+      "arcs": 715,
+      "elapsed_seconds": 0.062804,
+      "horizon_days": 180,
+      "mass": 1,
+      "policy_sha256": "52df7e591f75d2293d9f37c60e3934c7c6dd5d1316599d036ad747d4b89dda6b",
+      "right_censored": true,
+      "rows": 539,
+      "status": "FEASIBLE",
+      "verified": true
+    },
+    {
+      "arcs": 3115,
+      "elapsed_seconds": 0.331032,
+      "horizon_days": 780,
+      "mass": 1,
+      "policy_sha256": "72243634d50cf87ec4ec1a2c2ac71e279da0594d8744181ededaabcf43b93c03",
+      "right_censored": true,
+      "rows": 2339,
+      "status": "FEASIBLE",
+      "verified": true
+    },
+    {
+      "arcs": 7295,
+      "elapsed_seconds": 0.533756,
+      "horizon_days": 1825,
+      "mass": 1,
+      "policy_sha256": "9281f8d0720dc0ad98637412e10f4c97fda76b2d9c43fb72e42709ac2d90decd",
+      "right_censored": true,
+      "rows": 5474,
+      "status": "FEASIBLE",
+      "verified": true
+    },
+    {
+      "arcs": 14595,
+      "elapsed_seconds": 1.116214,
+      "horizon_days": 3650,
+      "mass": 1,
+      "policy_sha256": "7978beadf9a89dfe06f6e647855b8575929f64943a64931f500d8d938f9c0bec",
+      "right_censored": true,
+      "rows": 10949,
+      "status": "FEASIBLE",
+      "verified": true
+    }
+  ],
+  "scope": "bounded synthetic graph MACS, not full ACVM V2 or physical verification",
+  "storage_semantics": [
+    {
+      "case": "reference immediate spill",
+      "cost": 6,
+      "manifest": "001100",
+      "mass": 5,
+      "mass_optima": 1,
+      "reserve": "0",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": "strict pre-disposal capacity",
+      "cost": 6,
+      "manifest": "001100",
+      "mass": 5,
+      "mass_optima": 1,
+      "reserve": "0",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": "strict with enlarged synthetic capacity",
+      "cost": 6,
+      "manifest": "001100",
+      "mass": 5,
+      "mass_optima": 1,
+      "reserve": "0",
+      "status": "FEASIBLE"
+    }
+  ]
+}

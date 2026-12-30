@@ -1,0 +1,8 @@
+method,status,manifest,mass,cost,reserve,mass_optima,full_joint_reevaluation
+MACS,FEASIBLE,001100,5,6,0,1,FEASIBLE
+service only + stock,FEASIBLE,100000,2,2,0,1,INFEASIBLE
+closure target only + service,FEASIBLE,001100,5,6,0,1,FEASIBLE
+EDI target only + service,FEASIBLE,100000,2,2,0,1,INFEASIBLE
+static stock coverage (no production),STATIC_SCREEN_FAIL,,,,,,NOT_APPLICABLE
+"spares/maintenance, fabrication excluded",FEASIBLE,100000,2,2,0,1,INFEASIBLE
+saved greedy MAV (no rerun),FEASIBLE,100000,2,2,,,INFEASIBLE

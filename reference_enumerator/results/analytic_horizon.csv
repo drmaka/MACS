@@ -1,0 +1,16 @@
+horizon,deficit,reported_time,right_censored
+30,4,30,False
+30,44,30/11,False
+30,0,30,True
+180,4,30,False
+180,44,30/11,False
+180,0,180,True
+780,4,30,False
+780,44,30/11,False
+780,0,780,True
+1825,4,30,False
+1825,44,30/11,False
+1825,0,1825,True
+3650,4,30,False
+3650,44,30/11,False
+3650,0,3650,True

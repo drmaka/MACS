@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this computational research archive when referring to its model, data, code or results."
+title: "MACS: Minimum Autonomy-Enabling Cargo Selection for Mars Settlements"
+type: software
+authors:
+  - family-names: "Akhtar"
+    given-names: "Mohammad Amir Khusru"
+    affiliation: "Usha Martin University, Ranchi, India"
+repository-code: "https://github.com/drmaka/MACS"
+date-released: 2026-12-30
+keywords:
+  - Mars settlement
+  - cargo optimisation
+  - industrial autonomy
+  - ACVM
+  - nonanticipativity
+  - mixed-integer linear programming

@@ -1,0 +1,6 @@
+fixture,constraints,status,manifest,mass,cost,reserve,mass_optima,full_joint_reevaluation
+separate optima,both,FEASIBLE,1,2,2,0,1,FEASIBLE
+separate optima,closure-only,FEASIBLE,0,0,0,0,1,INFEASIBLE
+separate optima,dependency-only,FEASIBLE,0,0,0,0,1,INFEASIBLE
+clairvoyance,single causal policy,FEASIBLE,1,2,2,0,1,FEASIBLE
+clairvoyance,separate clairvoyant policies,FEASIBLE,0,0,0,,,INFEASIBLE

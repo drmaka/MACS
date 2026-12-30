@@ -1,0 +1,29 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+ every node/.style={font=\small},
+ job/.style={draw,rounded corners=2pt,align=center,minimum width=2.35cm,minimum height=0.83cm,fill=blue!4},
+ fail/.style={job,fill=orange!11},
+ finish/.style={job,fill=teal!10},
+ edge/.style={-{Stealth[length=2mm]},thick,gray!75!black}]
+\node[job] (n0) at (0,0) {Day 0\\Oxygen};
+\node[job] (n1) at (0,-1.3) {Day 1\\Fabrication};
+\node[job] (n2) at (-2.55,-3.0) {Day 2\\Fabrication};
+\node[fail] (f2) at (2.55,-3.0) {Day 2\\Controller repair};
+\node[job] (n3) at (-2.55,-4.45) {Day 3\\Oxygen + fabrication};
+\node[fail] (f3) at (2.55,-4.45) {Day 3\\Oxygen + fabrication};
+\node[finish] (n4) at (-2.55,-5.9) {Day 4\\No start; debit part};
+\node[finish] (f4) at (2.55,-5.9) {Day 4\\No start; debit part};
+\draw[edge] (n0) -- (n1);
+\draw[edge] (n1) -- node[above left,font=\scriptsize]{Nominal} (n2);
+\draw[edge] (n1) -- node[above right,font=\scriptsize]{Controller lost} (f2);
+\draw[edge] (n2) -- (n3);
+\draw[edge] (f2) -- (f3);
+\draw[edge] (n3) -- (n4);
+\draw[edge] (f3) -- (f4);
+\node[font=\footnotesize,align=center] at (-2.55,-6.9) {\(\RICI=1,\ \EDI=0\)};
+\node[font=\footnotesize,align=center] at (2.55,-6.9) {\(\RICI=1,\ \EDI=0\)};
+\end{tikzpicture}
+\caption{One independently verified causal policy for manifest \(001100\). Job labels denote starts after service at each information node. Both branches inherit the same pre-disruption decisions.}
+\label{fig:policy}
+\end{figure}

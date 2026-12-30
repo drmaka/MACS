@@ -1,0 +1,24 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+ width=0.96\linewidth,height=6.4cm,
+ xmin=0,xmax=3800,ymin=0,ymax=15600,
+ xlabel={Declared horizon (days)},ylabel={Graph size},
+ xtick={0,780,1825,3650},
+ ytick={0,5000,10000,15000},
+ scaled ticks=false,yticklabel style={/pgf/number format/fixed},
+ grid=major,major grid style={gray!18},axis lines=left,
+ legend style={at={(0.02,0.98)},anchor=north west,draw=none,font=\footnotesize},
+ tick label style={font=\footnotesize},label style={font=\small}]
+\addplot[blue!65!black,very thick,mark=*] coordinates
+ {(30,115)(180,715)(780,3115)(1825,7295)(3650,14595)};
+\addlegendentry{Hyperarcs}
+\addplot[teal!70!black,very thick,dashed,mark=square*] coordinates
+ {(30,89)(180,539)(780,2339)(1825,5474)(3650,10949)};
+\addlegendentry{Constraint rows}
+\end{axis}
+\end{tikzpicture}
+\caption{Actual graph sizes for the five sparse extended-horizon cases. Every case has one declared history and a verified feasible policy. The trend must not be extrapolated to a branching industrial network.}
+\label{fig:scaling}
+\end{figure}

@@ -1,0 +1,3644 @@
+[
+  {
+    "assets": {
+      "controller": 1,
+      "fabricator": 0,
+      "tool": 0
+    },
+    "budgets": {
+      "cost": 13,
+      "mass": 11,
+      "volume": 10
+    },
+    "capacity": [
+      9,
+      6,
+      9,
+      8,
+      4
+    ],
+    "catalogue": [
+      {
+        "arrival": 0,
+        "assets": {},
+        "cost": 2,
+        "id": "oxygen-stock",
+        "mass": 2,
+        "max": 1,
+        "stock": [
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 2
+      },
+      {
+        "arrival": 0,
+        "assets": {},
+        "cost": 2,
+        "id": "water-stock",
+        "mass": 1,
+        "max": 1,
+        "stock": [
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        "volume": 1
+      },
+      {
+        "arrival": 0,
+        "assets": {
+          "tool": 1
+        },
+        "cost": 2,
+        "id": "tool",
+        "mass": 2,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 1
+      },
+      {
+        "arrival": 0,
+        "assets": {
+          "fabricator": 1
+        },
+        "cost": 5,
+        "id": "fabricator",
+        "mass": 3,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 3
+      },
+      {
+        "arrival": 0,
+        "assets": {},
+        "cost": 2,
+        "id": "imported-spare",
+        "mass": 2,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "volume": 1
+      },
+      {
+        "arrival": 0,
+        "assets": {
+          "controller": 1
+        },
+        "cost": 5,
+        "id": "backup-controller",
+        "mass": 5,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 2
+      }
+    ],
+    "commodities": [
+      "oxygen",
+      "water",
+      "energy",
+      "ore",
+      "replacement"
+    ],
+    "cutoff": 0,
+    "floor": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "horizon": 5,
+    "initial_external": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "initial_local": [
+      2,
+      1,
+      2,
+      1,
+      0
+    ],
+    "nodes": {
+      "f2": {
+        "asset_loss": {
+          "controller": 1
+        },
+        "blocked_cargo": [],
+        "children": [
+          "f3"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 2,
+        "workers_lost": []
+      },
+      "f3": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "f4"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 3,
+        "workers_lost": []
+      },
+      "f4": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 4,
+        "workers_lost": []
+      },
+      "n0": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n1"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 0,
+        "workers_lost": []
+      },
+      "n1": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n2",
+          "f2"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 1,
+        "workers_lost": []
+      },
+      "n2": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n3"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 2,
+        "workers_lost": []
+      },
+      "n3": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n4"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 3,
+        "workers_lost": []
+      },
+      "n4": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 4,
+        "workers_lost": []
+      }
+    },
+    "provenance": "All quantities, costs, failure branches, skills and weights are synthetic integer test design, not calibrated Mars values.",
+    "recipes": [
+      {
+        "assets": {
+          "controller": 1
+        },
+        "duration": 1,
+        "id": "oxygen-production",
+        "input": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "install": {},
+        "output": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa": true,
+        "skills": [
+          "operate"
+        ]
+      },
+      {
+        "assets": {
+          "fabricator": 1,
+          "tool": 1
+        },
+        "duration": 1,
+        "id": "qualified-fabrication",
+        "input": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "install": {},
+        "output": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "qa": true,
+        "skills": [
+          "fabricate"
+        ]
+      },
+      {
+        "assets": {
+          "tool": 1
+        },
+        "duration": 1,
+        "id": "controller-repair",
+        "input": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "install": {
+          "controller": 1
+        },
+        "output": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa": true,
+        "skills": [
+          "repair"
+        ]
+      }
+    ],
+    "replacement": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "root": "n0",
+    "terminal": [
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "title": "Synthetic generated variant 0",
+    "units": [
+      "toy oxygen unit",
+      "toy water unit",
+      "toy energy unit",
+      "toy ore unit",
+      "toy qualified part"
+    ],
+    "weights": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "workers": {
+      "maker": [
+        "fabricate",
+        "repair"
+      ],
+      "operator": [
+        "operate",
+        "repair"
+      ]
+    }
+  },
+  {
+    "assets": {
+      "controller": 1,
+      "fabricator": 0,
+      "tool": 0
+    },
+    "budgets": {
+      "cost": 15,
+      "mass": 8,
+      "volume": 10
+    },
+    "capacity": [
+      9,
+      6,
+      9,
+      8,
+      4
+    ],
+    "catalogue": [
+      {
+        "arrival": 0,
+        "assets": {},
+        "cost": 3,
+        "id": "oxygen-stock",
+        "mass": 3,
+        "max": 1,
+        "stock": [
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 2
+      },
+      {
+        "arrival": 0,
+        "assets": {},
+        "cost": 2,
+        "id": "water-stock",
+        "mass": 2,
+        "max": 1,
+        "stock": [
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        "volume": 1
+      },
+      {
+        "arrival": 0,
+        "assets": {
+          "tool": 1
+        },
+        "cost": 2,
+        "id": "tool",
+        "mass": 2,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 1
+      },
+      {
+        "arrival": 0,
+        "assets": {
+          "fabricator": 1
+        },
+        "cost": 4,
+        "id": "fabricator",
+        "mass": 3,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 3
+      },
+      {
+        "arrival": 0,
+        "assets": {},
+        "cost": 2,
+        "id": "imported-spare",
+        "mass": 2,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "volume": 1
+      },
+      {
+        "arrival": 0,
+        "assets": {
+          "controller": 1
+        },
+        "cost": 5,
+        "id": "backup-controller",
+        "mass": 5,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 2
+      }
+    ],
+    "commodities": [
+      "oxygen",
+      "water",
+      "energy",
+      "ore",
+      "replacement"
+    ],
+    "cutoff": 0,
+    "floor": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "horizon": 5,
+    "initial_external": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "initial_local": [
+      2,
+      1,
+      2,
+      1,
+      0
+    ],
+    "nodes": {
+      "f2": {
+        "asset_loss": {
+          "controller": 1
+        },
+        "blocked_cargo": [],
+        "children": [
+          "f3"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 2,
+        "workers_lost": []
+      },
+      "f3": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "f4"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 3,
+        "workers_lost": []
+      },
+      "f4": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 4,
+        "workers_lost": []
+      },
+      "n0": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n1"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 0,
+        "workers_lost": []
+      },
+      "n1": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n2",
+          "f2"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 1,
+        "workers_lost": []
+      },
+      "n2": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n3"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 2,
+        "workers_lost": []
+      },
+      "n3": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n4"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "t": 3,
+        "workers_lost": []
+      },
+      "n4": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 4,
+        "workers_lost": []
+      }
+    },
+    "provenance": "All quantities, costs, failure branches, skills and weights are synthetic integer test design, not calibrated Mars values.",
+    "recipes": [
+      {
+        "assets": {
+          "controller": 1
+        },
+        "duration": 1,
+        "id": "oxygen-production",
+        "input": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "install": {},
+        "output": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa": true,
+        "skills": [
+          "operate"
+        ]
+      },
+      {
+        "assets": {
+          "fabricator": 1,
+          "tool": 1
+        },
+        "duration": 1,
+        "id": "qualified-fabrication",
+        "input": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "install": {},
+        "output": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "qa": true,
+        "skills": [
+          "fabricate"
+        ]
+      },
+      {
+        "assets": {
+          "tool": 1
+        },
+        "duration": 1,
+        "id": "controller-repair",
+        "input": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "install": {
+          "controller": 1
+        },
+        "output": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa": true,
+        "skills": [
+          "repair"
+        ]
+      }
+    ],
+    "replacement": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "root": "n0",
+    "terminal": [
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "title": "Synthetic generated variant 1",
+    "units": [
+      "toy oxygen unit",
+      "toy water unit",
+      "toy energy unit",
+      "toy ore unit",
+      "toy qualified part"
+    ],
+    "weights": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "workers": {
+      "maker": [
+        "fabricate",
+        "repair"
+      ],
+      "operator": [
+        "operate",
+        "repair"
+      ]
+    }
+  },
+  {
+    "assets": {
+      "controller": 1,
+      "fabricator": 0,
+      "tool": 0
+    },
+    "budgets": {
+      "cost": 12,
+      "mass": 8,
+      "volume": 10
+    },
+    "capacity": [
+      9,
+      6,
+      9,
+      8,
+      4
+    ],
+    "catalogue": [
+      {
+        "arrival": 0,
+        "assets": {},
+        "cost": 2,
+        "id": "oxygen-stock",
+        "mass": 3,
+        "max": 1,
+        "stock": [
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 2
+      },
+      {
+        "arrival": 0,
+        "assets": {},
+        "cost": 1,
+        "id": "water-stock",
+        "mass": 2,
+        "max": 1,
+        "stock": [
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        "volume": 1
+      },
+      {
+        "arrival": 0,
+        "assets": {
+          "tool": 1
+        },
+        "cost": 2,
+        "id": "tool",
+        "mass": 2,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 1
+      },
+      {
+        "arrival": 0,
+        "assets": {
+          "fabricator": 1
+        },
+        "cost": 4,
+        "id": "fabricator",
+        "mass": 3,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 3
+      },
+      {
+        "arrival": 0,
+        "assets": {},
+        "cost": 1,
+        "id": "imported-spare",
+        "mass": 2,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "volume": 1
+      },
+      {
+        "arrival": 0,
+        "assets": {
+          "controller": 1
+        },
+        "cost": 5,
+        "id": "backup-controller",
+        "mass": 5,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 2
+      }
+    ],
+    "commodities": [
+      "oxygen",
+      "water",
+      "energy",
+      "ore",
+      "replacement"
+    ],
+    "cutoff": 0,
+    "floor": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "horizon": 5,
+    "initial_external": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "initial_local": [
+      2,
+      1,
+      2,
+      1,
+      0
+    ],
+    "nodes": {
+      "f2": {
+        "asset_loss": {
+          "controller": 1
+        },
+        "blocked_cargo": [],
+        "children": [
+          "f3"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [
+          "tool"
+        ],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 2,
+        "workers_lost": []
+      },
+      "f3": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "f4"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 3,
+        "workers_lost": []
+      },
+      "f4": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 4,
+        "workers_lost": []
+      },
+      "n0": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n1"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 0,
+        "workers_lost": []
+      },
+      "n1": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n2",
+          "f2"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 1,
+        "workers_lost": []
+      },
+      "n2": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n3"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 2,
+        "workers_lost": []
+      },
+      "n3": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n4"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 3,
+        "workers_lost": []
+      },
+      "n4": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 4,
+        "workers_lost": []
+      }
+    },
+    "provenance": "All quantities, costs, failure branches, skills and weights are synthetic integer test design, not calibrated Mars values.",
+    "recipes": [
+      {
+        "assets": {
+          "controller": 1
+        },
+        "duration": 1,
+        "id": "oxygen-production",
+        "input": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "install": {},
+        "output": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa": true,
+        "skills": [
+          "operate"
+        ]
+      },
+      {
+        "assets": {
+          "fabricator": 1,
+          "tool": 1
+        },
+        "duration": 1,
+        "id": "qualified-fabrication",
+        "input": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "install": {},
+        "output": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "qa": true,
+        "skills": [
+          "fabricate"
+        ]
+      },
+      {
+        "assets": {
+          "tool": 1
+        },
+        "duration": 1,
+        "id": "controller-repair",
+        "input": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "install": {
+          "controller": 1
+        },
+        "output": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa": true,
+        "skills": [
+          "repair"
+        ]
+      }
+    ],
+    "replacement": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "root": "n0",
+    "terminal": [
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "title": "Synthetic generated variant 2",
+    "units": [
+      "toy oxygen unit",
+      "toy water unit",
+      "toy energy unit",
+      "toy ore unit",
+      "toy qualified part"
+    ],
+    "weights": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "workers": {
+      "maker": [
+        "fabricate",
+        "repair"
+      ],
+      "operator": [
+        "operate",
+        "repair"
+      ]
+    }
+  },
+  {
+    "assets": {
+      "controller": 1,
+      "fabricator": 0,
+      "tool": 0
+    },
+    "budgets": {
+      "cost": 11,
+      "mass": 12,
+      "volume": 10
+    },
+    "capacity": [
+      9,
+      6,
+      9,
+      8,
+      4
+    ],
+    "catalogue": [
+      {
+        "arrival": 0,
+        "assets": {},
+        "cost": 3,
+        "id": "oxygen-stock",
+        "mass": 2,
+        "max": 1,
+        "stock": [
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 2
+      },
+      {
+        "arrival": 0,
+        "assets": {},
+        "cost": 2,
+        "id": "water-stock",
+        "mass": 1,
+        "max": 1,
+        "stock": [
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        "volume": 1
+      },
+      {
+        "arrival": 0,
+        "assets": {
+          "tool": 1
+        },
+        "cost": 3,
+        "id": "tool",
+        "mass": 3,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 1
+      },
+      {
+        "arrival": 0,
+        "assets": {
+          "fabricator": 1
+        },
+        "cost": 4,
+        "id": "fabricator",
+        "mass": 3,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 3
+      },
+      {
+        "arrival": 0,
+        "assets": {},
+        "cost": 2,
+        "id": "imported-spare",
+        "mass": 1,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "volume": 1
+      },
+      {
+        "arrival": 0,
+        "assets": {
+          "controller": 1
+        },
+        "cost": 5,
+        "id": "backup-controller",
+        "mass": 4,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 2
+      }
+    ],
+    "commodities": [
+      "oxygen",
+      "water",
+      "energy",
+      "ore",
+      "replacement"
+    ],
+    "cutoff": 0,
+    "floor": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "horizon": 5,
+    "initial_external": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "initial_local": [
+      2,
+      1,
+      2,
+      1,
+      0
+    ],
+    "nodes": {
+      "f2": {
+        "asset_loss": {
+          "controller": 1
+        },
+        "blocked_cargo": [],
+        "children": [
+          "f3"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 2,
+        "workers_lost": []
+      },
+      "f3": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "f4"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 3,
+        "workers_lost": []
+      },
+      "f4": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 4,
+        "workers_lost": []
+      },
+      "n0": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n1"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 0,
+        "workers_lost": []
+      },
+      "n1": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n2",
+          "f2"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 1,
+        "workers_lost": [
+          "operator"
+        ]
+      },
+      "n2": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n3"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 2,
+        "workers_lost": []
+      },
+      "n3": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n4"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 3,
+        "workers_lost": []
+      },
+      "n4": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 4,
+        "workers_lost": []
+      }
+    },
+    "provenance": "All quantities, costs, failure branches, skills and weights are synthetic integer test design, not calibrated Mars values.",
+    "recipes": [
+      {
+        "assets": {
+          "controller": 1
+        },
+        "duration": 1,
+        "id": "oxygen-production",
+        "input": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "install": {},
+        "output": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa": true,
+        "skills": [
+          "operate"
+        ]
+      },
+      {
+        "assets": {
+          "fabricator": 1,
+          "tool": 1
+        },
+        "duration": 1,
+        "id": "qualified-fabrication",
+        "input": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "install": {},
+        "output": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "qa": true,
+        "skills": [
+          "fabricate"
+        ]
+      },
+      {
+        "assets": {
+          "tool": 1
+        },
+        "duration": 1,
+        "id": "controller-repair",
+        "input": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "install": {
+          "controller": 1
+        },
+        "output": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa": true,
+        "skills": [
+          "repair"
+        ]
+      }
+    ],
+    "replacement": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "root": "n0",
+    "terminal": [
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "title": "Synthetic generated variant 3",
+    "units": [
+      "toy oxygen unit",
+      "toy water unit",
+      "toy energy unit",
+      "toy ore unit",
+      "toy qualified part"
+    ],
+    "weights": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "workers": {
+      "maker": [
+        "fabricate",
+        "repair"
+      ],
+      "operator": [
+        "operate",
+        "repair"
+      ]
+    }
+  },
+  {
+    "assets": {
+      "controller": 1,
+      "fabricator": 0,
+      "tool": 0
+    },
+    "budgets": {
+      "cost": 12,
+      "mass": 9,
+      "volume": 10
+    },
+    "capacity": [
+      9,
+      6,
+      9,
+      8,
+      4
+    ],
+    "catalogue": [
+      {
+        "arrival": 0,
+        "assets": {},
+        "cost": 3,
+        "id": "oxygen-stock",
+        "mass": 3,
+        "max": 1,
+        "stock": [
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 2
+      },
+      {
+        "arrival": 0,
+        "assets": {},
+        "cost": 2,
+        "id": "water-stock",
+        "mass": 2,
+        "max": 1,
+        "stock": [
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        "volume": 1
+      },
+      {
+        "arrival": 0,
+        "assets": {
+          "tool": 1
+        },
+        "cost": 3,
+        "id": "tool",
+        "mass": 3,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 1
+      },
+      {
+        "arrival": 0,
+        "assets": {
+          "fabricator": 1
+        },
+        "cost": 5,
+        "id": "fabricator",
+        "mass": 4,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 3
+      },
+      {
+        "arrival": 0,
+        "assets": {},
+        "cost": 2,
+        "id": "imported-spare",
+        "mass": 2,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "volume": 1
+      },
+      {
+        "arrival": 0,
+        "assets": {
+          "controller": 1
+        },
+        "cost": 5,
+        "id": "backup-controller",
+        "mass": 4,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 2
+      }
+    ],
+    "commodities": [
+      "oxygen",
+      "water",
+      "energy",
+      "ore",
+      "replacement"
+    ],
+    "cutoff": 0,
+    "floor": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "horizon": 5,
+    "initial_external": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "initial_local": [
+      2,
+      1,
+      2,
+      1,
+      0
+    ],
+    "nodes": {
+      "f2": {
+        "asset_loss": {
+          "controller": 1
+        },
+        "blocked_cargo": [],
+        "children": [
+          "f3"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 2,
+        "workers_lost": []
+      },
+      "f3": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "f4"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            2,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 3,
+        "workers_lost": []
+      },
+      "f4": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 4,
+        "workers_lost": []
+      },
+      "n0": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n1"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 0,
+        "workers_lost": []
+      },
+      "n1": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n2",
+          "f2"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 1,
+        "workers_lost": []
+      },
+      "n2": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n3"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 2,
+        "workers_lost": []
+      },
+      "n3": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n4"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 3,
+        "workers_lost": []
+      },
+      "n4": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 4,
+        "workers_lost": []
+      }
+    },
+    "provenance": "All quantities, costs, failure branches, skills and weights are synthetic integer test design, not calibrated Mars values.",
+    "recipes": [
+      {
+        "assets": {
+          "controller": 1
+        },
+        "duration": 1,
+        "id": "oxygen-production",
+        "input": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "install": {},
+        "output": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa": true,
+        "skills": [
+          "operate"
+        ]
+      },
+      {
+        "assets": {
+          "fabricator": 1,
+          "tool": 1
+        },
+        "duration": 1,
+        "id": "qualified-fabrication",
+        "input": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "install": {},
+        "output": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "qa": true,
+        "skills": [
+          "fabricate"
+        ]
+      },
+      {
+        "assets": {
+          "tool": 1
+        },
+        "duration": 1,
+        "id": "controller-repair",
+        "input": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "install": {
+          "controller": 1
+        },
+        "output": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa": true,
+        "skills": [
+          "repair"
+        ]
+      }
+    ],
+    "replacement": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "root": "n0",
+    "terminal": [
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "title": "Synthetic generated variant 4",
+    "units": [
+      "toy oxygen unit",
+      "toy water unit",
+      "toy energy unit",
+      "toy ore unit",
+      "toy qualified part"
+    ],
+    "weights": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "workers": {
+      "maker": [
+        "fabricate",
+        "repair"
+      ],
+      "operator": [
+        "operate",
+        "repair"
+      ]
+    }
+  },
+  {
+    "assets": {
+      "controller": 1,
+      "fabricator": 0,
+      "tool": 0
+    },
+    "budgets": {
+      "cost": 14,
+      "mass": 8,
+      "volume": 10
+    },
+    "capacity": [
+      9,
+      6,
+      9,
+      8,
+      4
+    ],
+    "catalogue": [
+      {
+        "arrival": 0,
+        "assets": {},
+        "cost": 2,
+        "id": "oxygen-stock",
+        "mass": 3,
+        "max": 0,
+        "stock": [
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 2
+      },
+      {
+        "arrival": 0,
+        "assets": {},
+        "cost": 1,
+        "id": "water-stock",
+        "mass": 1,
+        "max": 1,
+        "stock": [
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        "volume": 1
+      },
+      {
+        "arrival": 0,
+        "assets": {
+          "tool": 1
+        },
+        "cost": 2,
+        "id": "tool",
+        "mass": 2,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 1
+      },
+      {
+        "arrival": 0,
+        "assets": {
+          "fabricator": 1
+        },
+        "cost": 4,
+        "id": "fabricator",
+        "mass": 3,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 3
+      },
+      {
+        "arrival": 0,
+        "assets": {},
+        "cost": 2,
+        "id": "imported-spare",
+        "mass": 2,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "volume": 1
+      },
+      {
+        "arrival": 0,
+        "assets": {
+          "controller": 1
+        },
+        "cost": 5,
+        "id": "backup-controller",
+        "mass": 4,
+        "max": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "volume": 2
+      }
+    ],
+    "commodities": [
+      "oxygen",
+      "water",
+      "energy",
+      "ore",
+      "replacement"
+    ],
+    "cutoff": 0,
+    "floor": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "horizon": 5,
+    "initial_external": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "initial_local": [
+      2,
+      1,
+      2,
+      1,
+      0
+    ],
+    "nodes": {
+      "f2": {
+        "asset_loss": {
+          "controller": 1
+        },
+        "blocked_cargo": [],
+        "children": [
+          "f3"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 2,
+        "workers_lost": []
+      },
+      "f3": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "f4"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 3,
+        "workers_lost": []
+      },
+      "f4": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 4,
+        "workers_lost": []
+      },
+      "n0": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n1"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 0,
+        "workers_lost": []
+      },
+      "n1": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n2",
+          "f2"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 1,
+        "workers_lost": []
+      },
+      "n2": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n3"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [
+          "qualified-fabrication"
+        ],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 2,
+        "workers_lost": []
+      },
+      "n3": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [
+          "n4"
+        ],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 3,
+        "workers_lost": []
+      },
+      "n4": {
+        "asset_loss": {},
+        "blocked_cargo": [],
+        "children": [],
+        "demand": {
+          "incumbent_A": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "incumbent_B": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "disabled": [],
+        "loss": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa_fail": [],
+        "supply": [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        "t": 4,
+        "workers_lost": []
+      }
+    },
+    "provenance": "All quantities, costs, failure branches, skills and weights are synthetic integer test design, not calibrated Mars values.",
+    "recipes": [
+      {
+        "assets": {
+          "controller": 1
+        },
+        "duration": 1,
+        "id": "oxygen-production",
+        "input": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "install": {},
+        "output": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa": true,
+        "skills": [
+          "operate"
+        ]
+      },
+      {
+        "assets": {
+          "fabricator": 1,
+          "tool": 1
+        },
+        "duration": 1,
+        "id": "qualified-fabrication",
+        "input": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "install": {},
+        "output": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "qa": true,
+        "skills": [
+          "fabricate"
+        ]
+      },
+      {
+        "assets": {
+          "tool": 1
+        },
+        "duration": 1,
+        "id": "controller-repair",
+        "input": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "install": {
+          "controller": 1
+        },
+        "output": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qa": true,
+        "skills": [
+          "repair"
+        ]
+      }
+    ],
+    "replacement": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "root": "n0",
+    "terminal": [
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "title": "Synthetic generated variant 5",
+    "units": [
+      "toy oxygen unit",
+      "toy water unit",
+      "toy energy unit",
+      "toy ore unit",
+      "toy qualified part"
+    ],
+    "weights": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "workers": {
+      "maker": [
+        "fabricate",
+        "repair"
+      ],
+      "operator": [
+        "operate",
+        "repair"
+      ]
+    }
+  }
+]

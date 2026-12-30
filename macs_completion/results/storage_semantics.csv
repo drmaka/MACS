@@ -1,0 +1,4 @@
+case,status,manifest,mass,cost,reserve,mass_optima
+reference immediate spill,FEASIBLE,001100,5,6,0,1
+strict pre-disposal capacity,FEASIBLE,001100,5,6,0,1
+strict with enlarged synthetic capacity,FEASIBLE,001100,5,6,0,1

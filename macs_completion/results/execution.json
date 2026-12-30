@@ -1,0 +1,142 @@
+{
+  "scope": "new independent MACS evidence only",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "commands": [
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_budget (test_new.IndependentTests.test_budget) ... ok\ntest_cutoff (test_new.IndependentTests.test_cutoff) ... ok\ntest_external_taint (test_new.IndependentTests.test_external_taint) ... ok\ntest_joint_separate (test_new.IndependentTests.test_joint_separate) ... ok\ntest_lexicographic_reserve_tie (test_new.IndependentTests.test_lexicographic_reserve_tie) ... ok\ntest_limit_unknown (test_new.IndependentTests.test_limit_unknown) ... ok\ntest_long_exact_short_fixture (test_new.IndependentTests.test_long_exact_short_fixture) ... ok\ntest_missing_data (test_new.IndependentTests.test_missing_data) ... ok\ntest_nonanticipativity (test_new.IndependentTests.test_nonanticipativity) ... ok\ntest_numerical_scale_unknown (test_new.IndependentTests.test_numerical_scale_unknown) ... ok\ntest_positive_worker_assignment (test_new.IndependentTests.test_positive_worker_assignment) ... ok\ntest_qa_fail (test_new.IndependentTests.test_qa_fail) ... ok\ntest_seed_service (test_new.IndependentTests.test_seed_service) ... ok\ntest_staff_capacity (test_new.IndependentTests.test_staff_capacity) ... ok\ntest_strict_storage (test_new.IndependentTests.test_strict_storage) ... ok\ntest_tampered_clairvoyant_choice (test_new.IndependentTests.test_tampered_clairvoyant_choice) ... ok\ntest_tampered_duplicate_start (test_new.IndependentTests.test_tampered_duplicate_start) ... ok\ntest_tampered_leaf_metrics (test_new.IndependentTests.test_tampered_leaf_metrics) ... ok\ntest_tampered_missing_information_node (test_new.IndependentTests.test_tampered_missing_information_node) ... ok\ntest_tampered_wrong_cost (test_new.IndependentTests.test_tampered_wrong_cost) ... ok\ntest_terminal_asset (test_new.IndependentTests.test_terminal_asset) ... ok\ntest_unknown_reference (test_new.IndependentTests.test_unknown_reference) ... ok\ntest_zero_denominator_path (test_new.IndependentTests.test_zero_denominator_path) ... ok\n\n----------------------------------------------------------------------\nRan 23 tests in 0.132s\n\nOK\n",
+      "seconds": 1.9149675300000126
+    },
+    {
+      "command": [
+        "python",
+        "experiments/run.py"
+      ],
+      "exit_code": 0,
+      "stdout": "Independent parity 58 of 58 agree; 11 checked feasible witnesses; minimum mass 5\nComparators 7\nGenerated 0 agreement True status FEASIBLE mass 5\nGenerated 1 agreement True status FEASIBLE mass 5\nGenerated 2 agreement True status FEASIBLE mass 7\nGenerated 3 agreement True status FEASIBLE mass 8\nGenerated 4 agreement True status FEASIBLE mass 9\nGenerated 5 agreement True status FEASIBLE mass 5\nStorage semantics [{'case': 'reference immediate spill', 'status': 'FEASIBLE', 'manifest': '001100', 'mass': 5, 'cost': 6, 'reserve': '0', 'mass_optima': 1}, {'case': 'strict pre-disposal capacity', 'status': 'FEASIBLE', 'manifest': '001100', 'mass': 5, 'cost': 6, 'reserve': '0', 'mass_optima': 1}, {'case': 'strict with enlarged synthetic capacity', 'status': 'FEASIBLE', 'manifest': '001100', 'mass': 5, 'cost': 6, 'reserve': '0', 'mass_optima': 1}]\nLong horizon {'horizon_days': 30, 'status': 'FEASIBLE', 'mass': 1, 'arcs': 115, 'rows': 89, 'verified': True, 'right_censored': True, 'elapsed_seconds': 0.013498, 'policy_sha256': 'cbfc085ef2a05229ece87b939e6f2b16afdbdd098f0f841f7e3088b3b985861d'}\nLong horizon {'horizon_days': 180, 'status': 'FEASIBLE', 'mass': 1, 'arcs': 715, 'rows': 539, 'verified': True, 'right_censored': True, 'elapsed_seconds': 0.062804, 'policy_sha256': '52df7e591f75d2293d9f37c60e3934c7c6dd5d1316599d036ad747d4b89dda6b'}\nLong horizon {'horizon_days': 780, 'status': 'FEASIBLE', 'mass': 1, 'arcs': 3115, 'rows': 2339, 'verified': True, 'right_censored': True, 'elapsed_seconds': 0.331032, 'policy_sha256': '72243634d50cf87ec4ec1a2c2ac71e279da0594d8744181ededaabcf43b93c03'}\nLong horizon {'horizon_days': 1825, 'status': 'FEASIBLE', 'mass': 1, 'arcs': 7295, 'rows': 5474, 'verified': True, 'right_censored': True, 'elapsed_seconds': 0.533756, 'policy_sha256': '9281f8d0720dc0ad98637412e10f4c97fda76b2d9c43fb72e42709ac2d90decd'}\nLong horizon {'horizon_days': 3650, 'status': 'FEASIBLE', 'mass': 1, 'arcs': 14595, 'rows': 10949, 'verified': True, 'right_censored': True, 'elapsed_seconds': 1.116214, 'policy_sha256': '7978beadf9a89dfe06f6e647855b8575929f64943a64931f500d8d938f9c0bec'}\n",
+      "stderr": "",
+      "seconds": 13.573993900000005
+    }
+  ],
+  "prior_inputs": {
+    "src/acvm.py": {
+      "sha256": "5feeca15b55c3b68d357cd7ff02221e0efe342044c8546a0e9af7386189b4add",
+      "git_blob": "0cdb96ba10d342a841d85a1b7d65796f002cd30b"
+    },
+    "data/benchmark.json": {
+      "sha256": "56bd5b9aa3de7deed5ba0626c3ed4eff209d8572c8abc6ee8bef34386974a177",
+      "git_blob": "f1c60ccae056a04e160c175830ecb55193e4dbf5"
+    },
+    "results/portfolios.csv": {
+      "sha256": "c1a34f39f78bcd6e59083d0dcdc93a101fe6e77a9a9f1bfccb82cfdac964a65f",
+      "git_blob": "375e7ab96c4674a36078169db532d5a5bd55b695"
+    },
+    "results/summary.json": {
+      "sha256": "0176bf51b7dbf459ed39a32a6bfe99052b3d6c9774bcc8c9e85b3e850e47a4d5",
+      "git_blob": "7b54be60f7141e1af5e52ee372054dc16ee90326"
+    }
+  },
+  "files": {
+    "FORMAL_MODEL.md": {
+      "sha256": "1536752bc7e16d012aaa5416b82e3d0ac932805e8fe61b6189b8698b581361a0",
+      "git_blob": "8febf7428cb5176300c8e8405501660e2853d335"
+    },
+    "README.md": {
+      "sha256": "8d61589e8527e2d260ca0109f95c9b05f1974c39cff5f88456a10abbce390401",
+      "git_blob": "3b31349eae199acf8d19edfbcc4ab31f1514c770"
+    },
+    "evidence/TARGETED_COMPARISON.md": {
+      "sha256": "feeb46df1f424da79f29dc946d0cc945cc84e2cebeb0d9b457e9c79a238a7805",
+      "git_blob": "368bc1d20f5e8614c98df196f281422ab5ad7a2e"
+    },
+    "evidence/supplemental.bib": {
+      "sha256": "824a806fb3646f8254983bdef85e25d294a72e2fa7a506464f82a84853a73f6a",
+      "git_blob": "147c8735d1e37d4e6810deddc5b23879275f666a"
+    },
+    "experiments/PROTOCOL.md": {
+      "sha256": "8e66fc419264f185c866883892875196add7ab788f1f54bc8f8aa73e08afd243",
+      "git_blob": "4555834e314f38fbf79ef6045bfcc01ec8be0dff"
+    },
+    "experiments/run.py": {
+      "sha256": "ec6a67fffbe240c2bd75f568566b6879d40de19689413d2afef181b93777dd3f",
+      "git_blob": "283ba9bb67288f8c78ac0ca2f3e1bc08da3b1c87"
+    },
+    "results/all_feasible_witnesses.json": {
+      "sha256": "83bdbe49c745e78417732e5d431e726c0df38627c437f7445c29fbd784f072f1",
+      "git_blob": "6674fe45e2879fe61f9143146f63cbb2f5504b06"
+    },
+    "results/comparators.csv": {
+      "sha256": "a3464a21bcb7f248b274fe674036106e13c0fbd335e9e7c0e5bf4ffd429bcafa",
+      "git_blob": "7d146d89d84b05edaf0750f0fe73e30feb989aee"
+    },
+    "results/counterexample_results.csv": {
+      "sha256": "c86e141c2af7b355ef77a08e9620f01aa3917b99bdc55494338f16718aeb752c",
+      "git_blob": "fd480390da265561ab0e0b7f837d243ff0831235"
+    },
+    "results/generated_instances.json": {
+      "sha256": "1e7ae9664ee17f884a4da3d4a6fc0cbebdc524244085eae23ea6386e1c13bb0e",
+      "git_blob": "317bb03eacb801f54919eb278484cc1b2dbbe249"
+    },
+    "results/generated_parity.csv": {
+      "sha256": "37b5f795b60721fefbcec92988220eb63dc14c2dd3ab48615746c92464e717f2",
+      "git_blob": "4d8ebd4865f0131e493d75d1eba958f9f3e6d628"
+    },
+    "results/independent_portfolio_parity.csv": {
+      "sha256": "8612edf49843df2537814bef6cb12cc403034a20e0fd8b3b16969bedf9705b11",
+      "git_blob": "a8e2644494538d4dded4fb1f1147189c1392a094"
+    },
+    "results/independent_witness.json": {
+      "sha256": "378860f34ffb9d4f079b3b60f01ae2f0fe55b2f5a1d8edec64fa85fd6d394f4d",
+      "git_blob": "db910cb373fffa019a392e96604177f3ca0d8039"
+    },
+    "results/long_horizon.csv": {
+      "sha256": "fa8003c652a9fa37150eb35527583c23279b744b1995e7eadcd4a0fe44ddcf67",
+      "git_blob": "03e99baf28ff9fa4709c4f08eb642beafdce8e31"
+    },
+    "results/storage_semantics.csv": {
+      "sha256": "0c6bb566fd6e36746b6202c98a39a9729ca66c1cc0cdd027e4789d44212142cb",
+      "git_blob": "079b86bad7042e5ee327e4e66abc15309160c4d5"
+    },
+    "results/summary.json": {
+      "sha256": "04dbc13995e07f6e2f33d99322730f2d7406bea13856ed3780d718f825edb56d",
+      "git_blob": "c566f346483760abbd29f5505082bbfa4d45c280"
+    },
+    "run_all.py": {
+      "sha256": "38a0476c86fd464e927114a9ab71dfcbb0856fa9d8078f05c783089adc7a014a",
+      "git_blob": "2e7e1e6a283b19f8187539444a0fade7a3d5c26d"
+    },
+    "src/fixtures.py": {
+      "sha256": "a93a8a762e4b5fb639c118148b6e8dd6e04822a671cd85a61dc09afc65bf1f0d",
+      "git_blob": "1882efcb8a70c88fcc27a8c744a44b6b5cffa4a7"
+    },
+    "src/graph_solver.py": {
+      "sha256": "43c4d60281403733e99534b2539e3de4d181a1ae542cfe488d2d231df31cac0a",
+      "git_blob": "250124cbea8aa8ce832f60895814ec4cc7c09136"
+    },
+    "src/schema.py": {
+      "sha256": "f096da6cfdb75e18c2bf5b2cb40d29e1d69e8dad878e4f033adc709fda37eba8",
+      "git_blob": "6d910f720c3e6322c7a5bdf4cba6da8a17c31774"
+    },
+    "src/witness.py": {
+      "sha256": "9803a1dc3ffb31d58d727a5bc184ba343a05ca41121be4464f4b1a4a75135e03",
+      "git_blob": "6bec3d47b0751e76319da8a7e1effc1bbf0157cc"
+    },
+    "tests/test_new.py": {
+      "sha256": "524c3408189bee9282c7499b6f6add870c7b885c9fd56c2d0b909b3cba8d8208",
+      "git_blob": "2463a88920e113c28a00123427e0c33aae6b0741"
+    }
+  }
+}
