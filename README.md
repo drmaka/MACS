@@ -76,7 +76,12 @@ Original input and output files are archived with the recorded receipts. The ful
 
 ## Relationship to Project Aegis
 
-The [original scientific companion](https://github.com/drmaka/Open-Letter/blob/10f5fa69c639ceee9338557a1635585030ca9766/book/science.tex) defines the seven-dimensional ACVM framework and reports the predecessor oxygen and coupled-resource demonstrations. The present repository focuses on the subsequent bounded MACS formulation. The continuous predecessor intervention threshold differs from the discrete completed-safe-interval measure used in the finite benchmark.
+The published scientific companion in *Open Letter: Project Aegis — Blueprint for Building Mars’s First Self-Sustaining City* introduces the seven-dimensional ACVM framework and reports the predecessor oxygen and coupled-resource demonstrations. This repository focuses on the subsequent bounded MACS formulation. The continuous predecessor intervention threshold differs from the discrete completed-safe-interval measure used in the finite benchmark.
+
+**Published book editions**
+
+- [English Kindle Edition](https://a.co/d/0eBOkGSI)
+- [Hindi Kindle Edition](https://amzn.in/d/07GxXaNs)
 
 ## Citation and rights
 

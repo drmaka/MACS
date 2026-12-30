@@ -1,14 +1,10 @@
 # Computational provenance and verification
 
-The original research revision is:
+The public MACS archive retains the reference enumerator, independent graph solver, checker, synthetic inputs, four predecessor programs, prototype tests, experimental scripts, results and execution receipts. Earlier computational source identities were checked when establishing this archive. The executable source files, input data, archived numerical results and original execution receipts remain unchanged.
 
-[drmaka/Open-Letter, commit 10f5fa69c639ceee9338557a1635585030ca9766](https://github.com/drmaka/Open-Letter/commit/10f5fa69c639ceee9338557a1635585030ca9766).
+The public archive includes the broader [ACVM V2 mathematical specification](mathematical_model/ACVM_V2_formal_specification.md), the restricted reference-model contract, the graph formulation and literature evidence. The broader specification is not the executed bounded benchmark. The paper bibliography and figure fragments accompany the research manuscript; they are not independently executed models. Editorial changes to the supporting documentation do not affect computational semantics or numerical results.
 
-The reference enumerator, independent graph solver, checker, synthetic inputs, four predecessor programs, prototype tests, experimental scripts, results and execution receipts are retained from this immutable source. The independent study used the earlier reference baseline at commit `2b1537008ae304f824e417cb7b07628bdeb62bd5`.
-
-The fifty original source files selected for the computational archive were each checked against the corresponding Git blob at the immutable source revision. Forty-four are byte-identical in this publication package, including all executable code, archived result data and original execution receipts. Six scientific documentation or bibliography files have limited editorial changes to remove internal project administration and clarify the scope of the earlier reference implementation. The mapping, source and archive Git blob IDs, and SHA-256 hashes appear in [SOURCE_PROVENANCE.tsv](SOURCE_PROVENANCE.tsv). The source execution receipts retain their original hash records and directory labels; administrative status records and historical readme drafts are not republished.
-
-The broader [ACVM V2 mathematical specification](mathematical_model/ACVM_V2_formal_specification.md) is adapted editorially from [the original formal specification](https://github.com/drmaka/Open-Letter/blob/10f5fa69c639ceee9338557a1635585030ca9766/revised/acvm_v2/GATE2_FORMAL_SPECIFICATION_V2.md), original Git blob `f10b66b21d3ca1e17a3c2bc6d7c7d637683e0917`. Its mathematical assumptions, analytical proofs and counterexamples are retained, but the broader specification is not the executed bounded benchmark. The paper bibliography and figure fragments accompany the supplied final research manuscript; they are not independently executed models.
+The current public archive file identities for the computational package are recorded in [SOURCE_PROVENANCE.tsv](SOURCE_PROVENANCE.tsv). The original execution receipts contain their original input and artifact checksums; the current `SHA256SUMS` records the current public files, including updated documentation. Historical receipt hashes for earlier documentation versions are not intended to match subsequently edited text.
 
 ## Standalone reproducibility check
 
@@ -17,5 +13,3 @@ A fresh copy of the publication package was executed in Python 3.12.16 with NumP
 The [fresh execution and comparison record](verification/reproduction.json) contains the actual command outputs, exit statuses and comparison details. The original archived results and execution receipts were not overwritten.
 
 The checksum manifest `SHA256SUMS` identifies the contents of the standalone archive. It excludes itself.
-
-No book manuscript or source in the originating repository was changed by this publication transfer.
