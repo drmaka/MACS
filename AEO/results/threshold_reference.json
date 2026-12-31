@@ -1,0 +1,110 @@
+[
+  {
+    "instance": "threshold_16_202601",
+    "n": 16,
+    "k": 5,
+    "objective": 13,
+    "design": 20518,
+    "seconds": 1.6696999864507234e-05,
+    "verified": true
+  },
+  {
+    "instance": "threshold_16_202602",
+    "n": 16,
+    "k": 5,
+    "objective": 16,
+    "design": 18476,
+    "seconds": 7.0819999109517084e-06,
+    "verified": true
+  },
+  {
+    "instance": "threshold_16_202603",
+    "n": 16,
+    "k": 5,
+    "objective": 14,
+    "design": 4425,
+    "seconds": 6.367999958456494e-06,
+    "verified": true
+  },
+  {
+    "instance": "threshold_24_202601",
+    "n": 24,
+    "k": 8,
+    "objective": 32,
+    "design": 1593894,
+    "seconds": 8.136999895214103e-06,
+    "verified": true
+  },
+  {
+    "instance": "threshold_24_202602",
+    "n": 24,
+    "k": 8,
+    "objective": 27,
+    "design": 2250796,
+    "seconds": 1.0368999937782064e-05,
+    "verified": true
+  },
+  {
+    "instance": "threshold_24_202603",
+    "n": 24,
+    "k": 8,
+    "objective": 25,
+    "design": 9179465,
+    "seconds": 8.059000037974329e-06,
+    "verified": true
+  },
+  {
+    "instance": "threshold_48_202601",
+    "n": 48,
+    "k": 16,
+    "objective": 60,
+    "design": 39896858775590,
+    "seconds": 0.0003951040000629291,
+    "verified": true
+  },
+  {
+    "instance": "threshold_48_202602",
+    "n": 48,
+    "k": 16,
+    "objective": 56,
+    "design": 88107515010094,
+    "seconds": 2.2730999944542418e-05,
+    "verified": true
+  },
+  {
+    "instance": "threshold_48_202603",
+    "n": 48,
+    "k": 16,
+    "objective": 54,
+    "design": 31490709402441,
+    "seconds": 3.940500005228387e-05,
+    "verified": true
+  },
+  {
+    "instance": "threshold_8_202601",
+    "n": 8,
+    "k": 2,
+    "objective": 3,
+    "design": 6,
+    "seconds": 6.006999910823652e-06,
+    "verified": true
+  },
+  {
+    "instance": "threshold_8_202602",
+    "n": 8,
+    "k": 2,
+    "objective": 4,
+    "design": 36,
+    "seconds": 5.741999984820723e-06,
+    "verified": true
+  },
+  {
+    "instance": "threshold_8_202603",
+    "n": 8,
+    "k": 2,
+    "objective": 3,
+    "design": 9,
+    "seconds": 3.833999926428078e-06,
+    "verified": true
+  }
+]

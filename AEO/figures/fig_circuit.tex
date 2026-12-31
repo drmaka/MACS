@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth,
+ box/.style={draw,rounded corners=2pt,align=center,minimum height=8mm,inner sep=3pt,font=\small,text width=27mm},
+ arr/.style={->,semithick}]
+\node[box] (root) at (0,0) {Decision state\\OR};
+\node[box] (a) at (-3.3,-1.5) {Action 1\\AND};
+\node[box] (b) at (3.3,-1.5) {Action 2\\AND};
+\node[box] (ar) at (-4.95,-3) {Required\\capabilities};
+\node[box] (as) at (-1.65,-3) {All successor\\states};
+\node[box] (br) at (1.65,-3) {Required\\capabilities};
+\node[box] (bs) at (4.95,-3) {All successor\\states};
+\draw[arr] (root)--(a); \draw[arr] (root)--(b);
+\draw[arr] (a)--(ar); \draw[arr] (a)--(as);
+\draw[arr] (b)--(br); \draw[arr] (b)--(bs);
+\end{tikzpicture}

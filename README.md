@@ -87,6 +87,10 @@ The published scientific companion in *Open Letter: Project Aegis — Blueprint 
 - [English Kindle Edition](https://a.co/d/0eBOkGSI)
 - [Hindi Kindle Edition](https://amzn.in/d/07GxXaNs)
 
+## AEO-Cert: autonomy-enabling optimisation
+
+The [AEO computational archive](AEO/) contains a distinct, structured certificate-based optimisation study: 60 synthetic benchmark instances, all 300 solver runs, the complete verified certificate ledger, code, tests, mathematical formulation and performance comparisons. On the ten commonly solved causal-tree instances, AEO-Cert batching was faster than direct MILP in every case (median paired time ratio 2.57); direct MILP solved two additional causal-tree cases and more instances overall. The archive claims this conditional measured advantage, not universal superiority. The original MACS computational files and paper remain unchanged.
+
 ## Citation and rights
 
 Akhtar, M. A. K. (2026). *MACS: Minimum Autonomy-Enabling Cargo Selection for Mars Settlements*. Computational research archive. https://github.com/drmaka/MACS.

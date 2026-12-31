@@ -1,0 +1,311 @@
+{
+  "threshold_parity": 21,
+  "instances": 60,
+  "runs": 300,
+  "verified_cuts": 12857,
+  "verified_optimal_witnesses": 173,
+  "reference_comparisons": 75,
+  "agreement_instances": 51,
+  "families": [
+    {
+      "family": "cover",
+      "method": "downset",
+      "runs": 12,
+      "solved": 3,
+      "median_all_seconds": 2.002966547000028,
+      "median_solved_calls": 48,
+      "median_solved_seconds": 0.3942570839999462
+    },
+    {
+      "family": "cover",
+      "method": "grow",
+      "runs": 12,
+      "solved": 6,
+      "median_all_seconds": 0.042607477000046856,
+      "median_solved_calls": 85.5,
+      "median_solved_seconds": 0.043132360500010236
+    },
+    {
+      "family": "cover",
+      "method": "single",
+      "runs": 12,
+      "solved": 12,
+      "median_all_seconds": 0.0613778800000091,
+      "median_solved_calls": 15.5,
+      "median_solved_seconds": 0.0613778800000091
+    },
+    {
+      "family": "cover",
+      "method": "batch",
+      "runs": 12,
+      "solved": 12,
+      "median_all_seconds": 0.019220821499970953,
+      "median_solved_calls": 4.0,
+      "median_solved_seconds": 0.019220821499970953
+    },
+    {
+      "family": "cover",
+      "method": "direct",
+      "runs": 12,
+      "solved": 12,
+      "median_all_seconds": 0.010460551999983636,
+      "median_solved_calls": 0.0,
+      "median_solved_seconds": 0.010460551999983636
+    },
+    {
+      "family": "vertex",
+      "method": "downset",
+      "runs": 12,
+      "solved": 3,
+      "median_all_seconds": 2.0028708644999824,
+      "median_solved_calls": 81,
+      "median_solved_seconds": 0.6473658339999702
+    },
+    {
+      "family": "vertex",
+      "method": "grow",
+      "runs": 12,
+      "solved": 3,
+      "median_all_seconds": 0.03211325399996667,
+      "median_solved_calls": 44,
+      "median_solved_seconds": 0.022054168000067875
+    },
+    {
+      "family": "vertex",
+      "method": "single",
+      "runs": 12,
+      "solved": 12,
+      "median_all_seconds": 0.10682141449996152,
+      "median_solved_calls": 23.5,
+      "median_solved_seconds": 0.10682141449996152
+    },
+    {
+      "family": "vertex",
+      "method": "batch",
+      "runs": 12,
+      "solved": 12,
+      "median_all_seconds": 0.02712392549995002,
+      "median_solved_calls": 6.0,
+      "median_solved_seconds": 0.02712392549995002
+    },
+    {
+      "family": "vertex",
+      "method": "direct",
+      "runs": 12,
+      "solved": 12,
+      "median_all_seconds": 0.0060933519999935015,
+      "median_solved_calls": 0.0,
+      "median_solved_seconds": 0.0060933519999935015
+    },
+    {
+      "family": "complement",
+      "method": "downset",
+      "runs": 12,
+      "solved": 3,
+      "median_all_seconds": 2.002415319000079,
+      "median_solved_calls": 64,
+      "median_solved_seconds": 0.6921201040000824
+    },
+    {
+      "family": "complement",
+      "method": "grow",
+      "runs": 12,
+      "solved": 3,
+      "median_all_seconds": 0.03359880749997046,
+      "median_solved_calls": 47,
+      "median_solved_seconds": 0.03187269000000015
+    },
+    {
+      "family": "complement",
+      "method": "single",
+      "runs": 12,
+      "solved": 8,
+      "median_all_seconds": 0.3644930565000095,
+      "median_solved_calls": 25.5,
+      "median_solved_seconds": 0.22110282249997226
+    },
+    {
+      "family": "complement",
+      "method": "batch",
+      "runs": 12,
+      "solved": 9,
+      "median_all_seconds": 0.06953260649999038,
+      "median_solved_calls": 5,
+      "median_solved_seconds": 0.04411358400000154
+    },
+    {
+      "family": "complement",
+      "method": "direct",
+      "runs": 12,
+      "solved": 9,
+      "median_all_seconds": 0.16391976450006496,
+      "median_solved_calls": 0,
+      "median_solved_seconds": 0.02328511600001093
+    },
+    {
+      "family": "causal",
+      "method": "downset",
+      "runs": 12,
+      "solved": 3,
+      "median_all_seconds": 2.0034385134999866,
+      "median_solved_calls": 121,
+      "median_solved_seconds": 1.502230499999996
+    },
+    {
+      "family": "causal",
+      "method": "grow",
+      "runs": 12,
+      "solved": 3,
+      "median_all_seconds": 0.051890558499962935,
+      "median_solved_calls": 62,
+      "median_solved_seconds": 0.038220245000047726
+    },
+    {
+      "family": "causal",
+      "method": "single",
+      "runs": 12,
+      "solved": 5,
+      "median_all_seconds": 2.0011878114999035,
+      "median_solved_calls": 18,
+      "median_solved_seconds": 0.1209473019998768
+    },
+    {
+      "family": "causal",
+      "method": "batch",
+      "runs": 12,
+      "solved": 10,
+      "median_all_seconds": 0.10091095550001228,
+      "median_solved_calls": 6.5,
+      "median_solved_seconds": 0.04346482250002737
+    },
+    {
+      "family": "causal",
+      "method": "direct",
+      "runs": 12,
+      "solved": 12,
+      "median_all_seconds": 0.5315428379999503,
+      "median_solved_calls": 0.0,
+      "median_solved_seconds": 0.5315428379999503
+    },
+    {
+      "family": "threshold",
+      "method": "downset",
+      "runs": 12,
+      "solved": 4,
+      "median_all_seconds": 2.0045336650000536,
+      "median_solved_calls": 4.0,
+      "median_solved_seconds": 0.008271442000022944
+    },
+    {
+      "family": "threshold",
+      "method": "grow",
+      "runs": 12,
+      "solved": 3,
+      "median_all_seconds": 0.08255282400000397,
+      "median_solved_calls": 26,
+      "median_solved_seconds": 0.010063128999945548
+    },
+    {
+      "family": "threshold",
+      "method": "single",
+      "runs": 12,
+      "solved": 4,
+      "median_all_seconds": 2.0042339070000708,
+      "median_solved_calls": 4.0,
+      "median_solved_seconds": 0.00832723250005074
+    },
+    {
+      "family": "threshold",
+      "method": "batch",
+      "runs": 12,
+      "solved": 4,
+      "median_all_seconds": 2.0086671670001124,
+      "median_solved_calls": 2.0,
+      "median_solved_seconds": 0.003633828499914671
+    },
+    {
+      "family": "threshold",
+      "method": "direct",
+      "runs": 12,
+      "solved": 6,
+      "median_all_seconds": 1.2768913965001047,
+      "median_solved_calls": 0.0,
+      "median_solved_seconds": 0.01594172099999014
+    },
+    {
+      "family": "all",
+      "method": "downset",
+      "runs": 60,
+      "solved": 16,
+      "median_all_seconds": 2.0032122064999953,
+      "median_solved_calls": 67.0,
+      "median_solved_seconds": 0.6317699499999776
+    },
+    {
+      "family": "all",
+      "method": "grow",
+      "runs": 60,
+      "solved": 18,
+      "median_all_seconds": 0.042172447500036014,
+      "median_solved_calls": 45.5,
+      "median_solved_seconds": 0.02696342900003401
+    },
+    {
+      "family": "all",
+      "method": "single",
+      "runs": 60,
+      "solved": 41,
+      "median_all_seconds": 0.22252377349997232,
+      "median_solved_calls": 21,
+      "median_solved_seconds": 0.08798550300002717
+    },
+    {
+      "family": "all",
+      "method": "batch",
+      "runs": 60,
+      "solved": 47,
+      "median_all_seconds": 0.039846313000055034,
+      "median_solved_calls": 5,
+      "median_solved_seconds": 0.020847145000061573
+    },
+    {
+      "family": "all",
+      "method": "direct",
+      "runs": 60,
+      "solved": 51,
+      "median_all_seconds": 0.024292376999994758,
+      "median_solved_calls": 0,
+      "median_solved_seconds": 0.014708090999988599
+    }
+  ],
+  "paired": {
+    "downset": {
+      "common": 16,
+      "batch_faster": 16,
+      "median_speed_ratio": 76.09649956964405,
+      "median_oracle_ratio": 27.125,
+      "batch_fewer_oracle_calls": 16
+    },
+    "grow": {
+      "common": 18,
+      "batch_faster": 18,
+      "median_speed_ratio": 3.108793064791439,
+      "median_oracle_ratio": 16.0,
+      "batch_fewer_oracle_calls": 18
+    },
+    "single": {
+      "common": 41,
+      "batch_faster": 40,
+      "median_speed_ratio": 4.804878356310511,
+      "median_oracle_ratio": 4.416666666666667,
+      "batch_fewer_oracle_calls": 41
+    },
+    "direct": {
+      "common": 47,
+      "batch_faster": 22,
+      "median_speed_ratio": 0.7458867932698384,
+      "median_oracle_ratio": null,
+      "batch_fewer_oracle_calls": null
+    }
+  }
+}

@@ -1,0 +1,44 @@
+\begin{table}[htbp]\centering
+\caption{Instances solved to reported optimality by family (12 instances per family).}
+\label{tab:families}
+\begin{tabular}{lrrrrr}\toprule
+Family & Downset & Grow & Single & Batch & Direct\\\midrule
+Covering & 3 & 6 & 12 & 12 & 12\\
+Vertex cover & 3 & 3 & 12 & 12 & 12\\
+Complementary & 3 & 3 & 8 & 9 & 9\\
+Causal tree & 3 & 3 & 5 & 10 & 12\\
+Threshold & 4 & 3 & 4 & 4 & 6\\
+\midrule
+Total & 16 & 18 & 41 & 47 & 51\\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering
+\caption{Instances solved by catalogue size (15 instances per size).}
+\label{tab:sizes}
+\begin{tabular}{rrrrrr}\toprule
+$n$ & Downset & Grow & Single & Batch & Direct\\\midrule
+8 & 15 & 15 & 15 & 15 & 15\\
+16 & 1 & 3 & 12 & 13 & 15\\
+24 & 0 & 0 & 8 & 12 & 12\\
+48 & 0 & 0 & 6 & 7 & 9\\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering
+\caption{Paired comparisons with AEO-Cert Batch on commonly solved instances. Ratios greater than one favour batching. Dashes indicate that oracle counts are not comparable.}
+\label{tab:paired}
+\begin{tabular}{lrrrr}\toprule
+Comparator & Common & Batch faster & Call ratio & Time ratio\\\midrule
+Downset & 16 & 16 & 27.12 & 76.10\\
+Grow & 18 & 18 & 16.00 & 3.11\\
+Single & 41 & 40 & 4.42 & 4.80\\
+Direct & 47 & 22 & -- & 0.75\\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering
+\caption{Paired direct-MILP comparison by benchmark family. Each family contains 12 instances. The ratio is the median of direct elapsed time divided by batch elapsed time on the common solved subset.}
+\label{tab:familypaired}
+\begin{tabular}{lrrrrr}\toprule
+Family & Batch & Direct & Common & Batch faster & Ratio\\\midrule
+Covering & 12 & 12 & 12 & 4 & 0.46\\
+Vertex cover & 12 & 12 & 12 & 0 & 0.32\\
+Complementary & 9 & 9 & 9 & 5 & 1.00\\
+Causal tree & 10 & 12 & 10 & 10 & 2.57\\
+Threshold & 4 & 6 & 4 & 3 & 1.31\\
+\bottomrule\end{tabular}\end{table}

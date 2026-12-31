@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth, node distance=6mm,
+ box/.style={draw,rounded corners=2pt,align=center,minimum height=7mm,text width=48mm,font=\small},
+ arr/.style={->,semithick}]
+\node[box] (master) {Minimum-cost\\hitting-set master};
+\node[box,below=of master] (oracle) {Evaluate causal circuit};
+\node[box,below left=8mm and 2mm of oracle] (good) {Verify feasible design\\and return optimum};
+\node[box,below right=8mm and 2mm of oracle] (fail) {Propagate bounded\\failure certificates};
+\node[box,below=of fail] (check) {Independently verify\\and add cuts};
+\draw[arr] (master)--(oracle);
+\draw[arr] (oracle)--node[above left,font=\scriptsize]{True}(good);
+\draw[arr] (oracle)--node[above right,font=\scriptsize]{False}(fail);
+\draw[arr] (fail)--(check);
+\draw[arr] (check.east)--++(5mm,0)|-(master.east);
+\end{tikzpicture}

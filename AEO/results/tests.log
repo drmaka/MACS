@@ -1,0 +1,13 @@
+test_all_masks_and_cuts (test_aeo.TestAEO.test_all_masks_and_cuts) ... ok
+test_exact_optima (test_aeo.TestAEO.test_exact_optima) ... ok
+test_infeasible_constant (test_aeo.TestAEO.test_infeasible_constant) ... ok
+test_invalid_cut (test_aeo.TestAEO.test_invalid_cut) ... ok
+test_invalid_gate (test_aeo.TestAEO.test_invalid_gate) ... ok
+test_limit (test_aeo.TestAEO.test_limit) ... ok
+test_shared_action_counterexample (test_aeo.TestAEO.test_shared_action_counterexample) ... ok
+test_true_constant (test_aeo.TestAEO.test_true_constant) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 6.137s
+
+OK

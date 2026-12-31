@@ -1,0 +1,30 @@
+# AEO-Cert: bounded failure-certificate search
+
+**Scope.** Minimum weighted binary design for a monotone AND/OR decision circuit (including finite causal policies with optional capability availability, a fixed explicit state/transition graph, and no adverse acquisition effect). This is a restricted abstraction of AEO, not equivalent to every MACS trajectory constraint. Here all non-design state feasibility is encoded in the circuit. The general inventory/resource AEO model remains a separate development.
+
+Let G be a topologically ordered acyclic Boolean circuit: inputs are acquisition bits y_j, constants, AND and OR gates. A causal decision state is an OR over possible actions; an action is an AND of its capability requirements and all admissible successor-state winning predicates. Terminal states are Boolean feasibility predicates already encoded. This includes shared capabilities and AND requirements across uncertainty branches. With nonnegative integer acquisition weights w, minimise w^Ty subject to F(y)=1. Budgets/other design restrictions are possible in the master if they preserve the declared model; this implementation uses only binary design bounds. A terminal service/closure/dependency target must be represented correctly in the finite state before constructing G.
+
+Given a failed candidate S, a failure certificate B subset of absent inputs has F(V\B)=0, where V is the set of all inputs. Monotonicity implies every feasible design intersects B. A cut is sum_{j in B} y_j>=1. The empty certificate means constant infeasibility. Unlike a global down-set exclusion of all absent inputs, B may be much smaller.
+
+## Bounded multi-certificate recursion
+
+Evaluate all gates at S. At each false gate maintain an antichain of at most K certificate masks:
+* false input j: {{j}}; false constant: {empty}; true gate: no failure certificate.
+* false AND: merge certificates from each false child; each alone entails failure.
+* false OR: all children false. Combine one certificate from each child by union; reduce duplicates and supersets after each pairwise cross-product.
+* Keep at most K by increasing cardinality, then numerical bit mask (deterministic). Pruning a valid certificate does not invalidate any retained certificate; it may lose a stronger or different cut. Never replace the entire nonempty family by an empty family. Handle empty gates as constants or disallow them.
+Take every retained root certificate, independently validate by evaluating the full circuit with exactly the certified inputs turned off, and add to the minimum-cost hitting-set master. Existing supersets can be removed. Re-solve master. K=1 is a single-certificate baseline. K>1 obtains multiple valid cuts from one failed design; compares to full absent-set cut and greedy maximal-infeasible extension. The same preprocessing and MILP backend are used for cut masters. Direct circuit MILP is a strong structural baseline.
+
+## Proof
+
+Induct over gate order: for false input/constant valid by definition. AND is false whenever at least one child is false, so each child's certificate suffices. OR is false whenever every child is false; union of one certificate per child suffices by monotonicity. Certificates use only absent inputs, so each new row excludes current candidate (or globally proves infeasibility). At least one certificate is retained at each false gate for K>=1. Inclusion dominance removes only redundant rows. At termination with feasible minimum-cost master solution, all previous cuts were necessary, hence its cost is a lower bound on any feasible design and is attained. At most 2^n failed candidates; exact master termination or a valid reported gap required. Numerical MILP statuses are reported as solver-certified, not formally machine-checked proof objects. Small-case exhaustive optimum verifies backend results. A cut-call budget is NOT a proof.
+
+For M gates and E arcs, the raw combination at each OR child uses at most K^2 masks; naive pairwise subset filtering on the resulting candidates costs O(K^4) bitmask comparisons per arc, plus sorting. AND merging uses bounded groups and same reduction (can process incrementally). Space O(MK) masks plus at most K^2 temporary combinations. Bit operations depend on input length. Master can be exponentially hard (set cover special case). No guarantee of fewer calls than a different algorithm or faster runtime.
+
+## Relation to prior work
+
+This is a structured implementation and evaluation of implicit hitting-set / logic-based Benders with bounded batched fault certificates, not a new solver paradigm. Established minimal fault cut sets use Boolean gates, absorption and duality. The candidate-specific limited antichain propagation, joint causal circuit use, exact cut checking and empirical comparison constitute the proposed technical contribution. Prior novelty of this particular combination has not been established; the generic recursion and hitting-set master have established precedents. Source-level evidence appears in RELATED_WORK.md.
+
+## Provable separation family
+
+Consider F(y)=AND_{j=1}^n y_j, w_j=1, no other constraints. Only the full design is feasible. Cost-ordered master with a single global down-set cut must visit every proper subset: when a set S of cardinality k is selected, every strict subset has smaller cost and has already been excluded; no equal-size distinct set is in its down-set. Thus 2^n-1 failed candidates and 2^n total oracle calls, under unlimited exact solves. Single structural certificate reveals one missing singleton per failed candidate, so n+1 total calls. Bounded batch propagation K yields min(K, number missing) distinct singleton certificates; master selects exactly these forced inputs and no unforced positive-cost input, so ceil(n/K)+1 calls. This analytical separation does not compare against direct MILP, which encodes all n constraints at once. It explains when batched structure matters for a decomposed model; it is not an average-case or universal speed theorem.
