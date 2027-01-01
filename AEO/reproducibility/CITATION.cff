@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript and this computational reproducibility release."
+title: "AEO-Cert: bounded failure-certificate decomposition for minimum-cost causal capability selection"
+type: software
+authors:
+  - family-names: Akhtar
+    given-names: Mohammad Amir Khusru
+    affiliation: "Usha Martin University, Angara, Ranchi 835103, Jharkhand, India"
+version: "1.0"
+date-released: 2027-01-01
+repository-code: "https://github.com/drmaka/MACS/tree/main/AEO"
+keywords:
+  - "Combinatorial optimisation"
+  - "Implicit hitting sets"
+  - "Boolean circuits"
+  - "Robust planning"
