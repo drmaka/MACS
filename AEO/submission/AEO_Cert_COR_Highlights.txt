@@ -1,0 +1,5 @@
+- Bounded failure certificates separate every rejected positive-circuit design.
+- A finite-world planning model preserves nonanticipative policy feasibility.
+- A shared-DAG family has exponentially many minimal failure certificates.
+- Held-out tests show direct MILP outperforms the adaptive variant overall.
+- Exact enumeration validates a synthetic restoration application.
