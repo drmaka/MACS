@@ -3,6 +3,17 @@
 **Mohammad Amir Khusru Akhtar**  
 Usha Martin University, Angara, Ranchi 835103, Jharkhand, India
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25870882.svg)](https://doi.org/10.5281/zenodo.25870882)
+
+## Research Paper and Reproducibility Archive
+
+The AEO-Cert research manuscript and supplementary
+computational materials are permanently archived on Zenodo.
+
+**DOI:** https://doi.org/10.5281/zenodo.25870882
+
+---
+
 ## Overview
 
 Autonomy-enabling optimisation (AEO) asks which capabilities must be acquired before uncertainty is resolved so that an admissible operating policy exists. AEO-Cert is a specialised certificate-based decomposition algorithm for minimum-cost selection on positive Boolean circuits. It separates a minimum-cost hitting-set acquisition master from a causal feasibility evaluator and uses bounded failure-certificate propagation through shared gates to generate independently verified necessary inequalities.
