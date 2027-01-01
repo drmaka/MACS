@@ -1,4 +1,4 @@
-# Autonomy-enabling optimisation (AEO-Cert): Bounded failure-certificate decomposition for minimum-cost causal capability selection
+# Autonomy-enabling optimisation: AEO-Cert for minimum-cost causal capability selection via bounded failure certificates
 
 **Mohammad Amir Khusru Akhtar**  
 Usha Martin University, Angara, Ranchi 835103, Jharkhand, India
